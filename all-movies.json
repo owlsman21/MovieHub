@@ -1,5 +1,78 @@
 [
     {
+        "id": "vampires-of-the-velvet-lounge-2026",
+        "title": "Vampires of the Velvet Lounge (2026) Full Movie | Mena Suvari, Dichen Lachman & Stephen Dorff | Horror Comedy",
+        "year": 2026,
+        "director": "Adam Sherman",
+        "cast": "Mena Suvari, Dichen Lachman, Stephen Dorff, Rosa Salazar, Lochlyn Munro, India Eisley, Sarah Dumont, Tyrese Gibson, Mark Boone Junior, Tom Berenger, Timothy V. Murphy, Sherman Augustus",
+        "quality": "HD",
+        "genres": [
+            "Horror",
+            "Comedy",
+            "Action",
+            "Thriller"
+        ],
+        "topPick": "y",
+        "description": "A coven of vampires hunting on dating apps schedules dates only to cross paths with undercover vampire hunters, sparking an action-packed night of modern horror madness. Directed by Adam Sherman. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "16098494057118",
+        "source": "ok.ru",
+        "posterUrl": "images/vampires of the velvet lounge 2026.jpg"
+    },
+    {
+        "id": "hollow-man-2000",
+        "title": "Hollow Man (2000) Full Movie | Kevin Bacon, Elisabeth Shue & Josh Brolin | Sci-Fi Horror Thriller",
+        "year": 2000,
+        "director": "Paul Verhoeven",
+        "cast": "Kevin Bacon, Elisabeth Shue, Josh Brolin, Kim Dickens, Greg Grunberg, Joey Slotnick, Mary Randle, William Devane",
+        "quality": "HD",
+        "genres": [
+            "Sci-Fi",
+            "Horror",
+            "Thriller"
+        ],
+        "topPick": "N",
+        "description": "When brilliant but arrogant scientist Sebastian Caine (Kevin Bacon) tests an experimental invisibility serum on himself and the reversal formula fails, he grows increasingly unstable and turns against his research team (Elisabeth Shue and Josh Brolin) inside their underground lab. Directed by Paul Verhoeven. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "17480798046878",
+        "source": "ok.ru",
+        "posterUrl": "images/hollow man 2000.jpg"
+    },
+    {
+        "id": "love-at-first-bite-1979",
+        "title": "Love at First Bite (1979) Full Movie | George Hamilton, Susan Saint James & Richard Benjamin | Comedy Horror",
+        "year": 1979,
+        "director": "Stan Dragoti",
+        "cast": "George Hamilton, Susan Saint James, Richard Benjamin, Dick Shawn, Arte Johnson, Sherman Hemsley, Isabel Sanford, Ronnie Schell, Barry Gordon, Bob Basso, Bryan O'Byrne, Ralph Manza, Michael Pataki, Susan Tolsky",
+        "quality": "HD",
+        "genres": [
+            "Comedy",
+            "Horror",
+            "Romance",
+            "Classics"
+        ],
+        "topPick": "N",
+        "description": "Evicted from his Transylvanian castle, Count Vladimir Dracula (George Hamilton) relocates to 1970s New York City with Renfield (Arte Johnson) to romance a supermodel (Susan Saint James) he believes is his reincarnated true love, while her psychiatrist and Van Helsing descendant (Richard Benjamin) tries to stop him. Directed by Stan Dragoti. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "17481219115678",
+        "source": "ok.ru",
+        "posterUrl": "images/love at first bite 1979.jpg"
+    },
+    {
+        "id": "the-river-1984",
+        "title": "The River (1984) Full Movie | Mel Gibson, Sissy Spacek & Scott Glenn | Classic Drama",
+        "year": 1984,
+        "director": "Mark Rydell",
+        "cast": "Mel Gibson, Sissy Spacek, Scott Glenn, Shane Bailey, Becky Jo Lynch, Barry Primus, Charlie Robinson, Billy Green Bush, Don Hood, James Tolkan, Jack Starrett",
+        "quality": "HD",
+        "genres": [
+            "Drama",
+            "Classics"
+        ],
+        "topPick": "N",
+        "description": "Struggling Tennessee farmers Tom and Mae Garvey (Mel Gibson and Sissy Spacek) battle devastating river floods, falling crop prices, and a ruthless local developer (Scott Glenn) determined to buy out their family land for a hydroelectric dam. Directed by Mark Rydell. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "2960472083102",
+        "source": "ok.ru",
+        "posterUrl": "images/the river 1984.jpg"
+    },
+    {
         "id": "santa-fe-trail-1940",
         "title": "Santa Fe Trail (1940) Full Movie | Errol Flynn, Olivia de Havilland & Ronald Reagan | Classic Western",
         "year": 1940,
@@ -8607,15 +8680,22 @@
     },
     {
         "id": "vampires-1998",
-        "title": "Vampires (1998) Full Movie | James Woods & Daniel Baldwin | Action Horror Classic",
+        "title": "Vampires Uncut (1998) Full Movie | James Woods, Daniel Baldwin & Sheryl Lee | Action Horror Western",
         "year": 1998,
         "director": "John Carpenter",
+        "cast": "James Woods, Daniel Baldwin, Sheryl Lee, Thomas Ian Griffith, Maximilian Schell, Tim Guinee, Mark Boone Junior, Gregory Sierra, Cary-Hiroyuki Tagawa",
         "quality": "HD",
-        "genres": "Horror, Action, Thriller",
-        "description": "A vengeful vampire slayer and his team of hunters are hired by the Vatican to find and destroy a powerful vampire master seeking an ancient cross that would allow vampires to endure sunlight.",
-        "embedId": "7076423338649",
+        "genres": [
+            "Horror",
+            "Action",
+            "Western",
+            "Thriller"
+        ],
+        "topPick": "N",
+        "description": "Vatican-backed vampire slayer Jack Crow (James Woods) and his surviving partner Tony Montoya (Daniel Baldwin) race across New Mexico to stop ancient master vampire Jan Valek (Thomas Ian Griffith) from claiming an ancient cross that will let vampires walk in sunlight. Directed by John Carpenter. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "17025047071390",
         "source": "ok.ru",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2FlMTI1YTYtY2E1Yy00ZmZlLTljMTAtMWUwZGZjNTU1OGU0XkEyXkFqcGc@._V1_.jpg"
+        "posterUrl": "images/vampires uncut 1998.jpg"
     },
     {
         "id": "the-high-and-the-mighty-1954",
@@ -14619,16 +14699,42 @@
         "source": "ok.ru"
     },
     {
-        "id": "Mannequin-2",
-        "posterUrl": "images/Mannequin 2.jpg",
-        "year": 1991,
-        "title": "Mannequin 2: On The Move (1991)",
-        "description": "Although Jason (William Ragsdale) works as a department store clerk, he is also a reincarnated prince. Long ago, his beloved Jessie (Kristy Swanson) was snatched away from him by an evil wizard (Terry Kiser) who used his powers to transform her into wooden statue. Now Jessie is in Jason's department store as a mannequin. When he encounters her, she awakens from her thousand-year sleep. They quickly revive their romance, but the evil wizard has been reincarnated as well, and he's up to no good.",
-        "embedId": "943377877542",
+        "id": "mannequin-1987",
+        "title": "Mannequin (1987) Full Movie | Andrew McCarthy, Kim Cattrall & Estelle Getty | Romantic Fantasy Comedy",
+        "year": 1987,
+        "director": "Michael Gottlieb",
+        "cast": "Andrew McCarthy, Kim Cattrall, Estelle Getty, James Spader, G. W. Bailey, Meshach Taylor, Carole Davis, Steve Vinovich, Christopher Maher, Phyllis Newman",
+        "quality": "HD",
         "genres": [
-            "Comedy"
+            "Comedy",
+            "Romance",
+            "Fantasy",
+            "Classics"
         ],
-        "source": "ok.ru"
+        "topPick": "N",
+        "description": "Struggling artist Jonathan Switcher (Andrew McCarthy) takes a job as a department store window dresser and falls in love when the mannequin he sculpted comes to life as Emmy (Kim Cattrall), an ancient Egyptian spirit, inspiring dazzling window displays while the store's scheming manager (James Spader) tries to sabotage them. Directed by Michael Gottlieb. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "17478455593630",
+        "source": "ok.ru",
+        "posterUrl": "images/mannequin 1987.jpg"
+    },
+    {
+        "id": "mannequin-2-on-the-move-1991",
+        "title": "Mannequin 2: On the Move (1991) Full Movie | Kristy Swanson, William Ragsdale & Meshach Taylor | Romantic Fantasy Comedy",
+        "year": 1991,
+        "director": "Stewart Raffill",
+        "cast": "Kristy Swanson, William Ragsdale, Meshach Taylor, Terry Kiser, Stuart Pankin, Cynthia Harris, Andrew Hill Newman",
+        "quality": "HD",
+        "genres": [
+            "Comedy",
+            "Romance",
+            "Fantasy",
+            "Classics"
+        ],
+        "topPick": "N",
+        "description": "Department store clerk Jason (William Ragsdale) discovers he is a reincarnated prince when he accidentally awakens Jessie (Kristy Swanson), a peasant girl frozen as a wooden mannequin by an evil sorcerer (Terry Kiser) a thousand years ago—sparking a modern-day romance while the reincarnated villain plots to reclaim a magic necklace. Directed by Stewart Raffill. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "943377877542",
+        "source": "ok.ru",
+        "posterUrl": "images/Mannequin 2.jpg"
     },
     {
         "id": "Ghost-Ship",
@@ -16007,25 +16113,25 @@
         "source": "ok.ru",
         "year": 1972
     },
-   {
-    "id": "pulp-fiction-1994",
-    "title": "Pulp Fiction (1994) Full Movie | John Travolta, Samuel L. Jackson & Uma Thurman | Crime Drama Thriller",
-    "year": 1994,
-    "director": "Quentin Tarantino",
-    "cast": "John Travolta, Samuel L. Jackson, Uma Thurman, Bruce Willis, Harvey Keitel, Tim Roth, Amanda Plummer, Ving Rhames, Eric Stoltz, Rosanna Arquette, Christopher Walken, Maria de Medeiros",
-    "quality": "HD",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Thriller",
-      "Classics"
-    ],
-    "topPick": "y",
-    "description": "The lives of two mob hitmen (John Travolta and Samuel L. Jackson), a boxer (Bruce Willis), a gangster's wife (Uma Thurman), and a pair of diner bandits intertwine in four tales of violence and redemption across Los Angeles. Directed by Quentin Tarantino. Watch more on MovieHub: https://moviehub.uk/",
-    "embedId": "16702134291047",
-    "source": "ok.ru",
-    "posterUrl": "images/pulp fiction.jpg"
-  },
+    {
+        "id": "pulp-fiction-1994",
+        "title": "Pulp Fiction (1994) Full Movie | John Travolta, Samuel L. Jackson & Uma Thurman | Crime Drama Thriller",
+        "year": 1994,
+        "director": "Quentin Tarantino",
+        "cast": "John Travolta, Samuel L. Jackson, Uma Thurman, Bruce Willis, Harvey Keitel, Tim Roth, Amanda Plummer, Ving Rhames, Eric Stoltz, Rosanna Arquette, Christopher Walken, Maria de Medeiros",
+        "quality": "HD",
+        "genres": [
+            "Crime",
+            "Drama",
+            "Thriller",
+            "Classics"
+        ],
+        "topPick": "y",
+        "description": "The lives of two mob hitmen (John Travolta and Samuel L. Jackson), a boxer (Bruce Willis), a gangster's wife (Uma Thurman), and a pair of diner bandits intertwine in four tales of violence and redemption across Los Angeles. Directed by Quentin Tarantino. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "16702134291047",
+        "source": "ok.ru",
+        "posterUrl": "images/pulp fiction.jpg"
+    },
     {
         "id": "Smokey-And-The-Bandit",
         "title": "Smokey And The Bandit",
@@ -21998,17 +22104,23 @@
     },
     {
         "id": "the-thing-1982",
-        "title": "The Thing",
+        "title": "The Thing (1982) Full Movie | Kurt Russell, Keith David & Wilford Brimley | Sci-Fi Horror Thriller",
         "year": 1982,
-        "description": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+        "director": "John Carpenter",
+        "cast": "Kurt Russell, Wilford Brimley, T. K. Carter, David Clennon, Keith David, Richard Dysart, Charles Hallahan, Peter Maloney, Richard Masur, Donald Moffat, Joel Polis, Thomas G. Waites",
+        "quality": "HD",
         "genres": [
             "Horror",
             "Sci-Fi",
-            "Movie"
+            "Thriller",
+            "Mystery",
+            "Classics"
         ],
-        "posterUrl": "images/the-thing-1982.jpg",
-        "source": "rumble",
-        "embedId": "v71wae6"
+        "topPick": "N",
+        "description": "At a remote Antarctic research outpost, helicopter pilot R. J. MacReady (Kurt Russell) and his crew are hunted by a parasitic, shape-shifting alien life-form that assimilates and imitates its victims—sparking deadly paranoia as no one knows who is still human. Directed by John Carpenter. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "10046375004879",
+        "source": "ok.ru",
+        "posterUrl": "images/the-thing-1982.jpg"
     },
     {
         "id": "the-thing-2011",
