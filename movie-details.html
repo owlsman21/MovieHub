@@ -128,6 +128,48 @@ nav a:hover {
             border-color: #e50914;
         }
 
+        /* ALTERNATE LANGUAGE VERSIONS BAR */
+        .alt-languages-bar {
+            max-width: 850px;
+            margin: 12px auto 0;
+            display: none;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            background: #141414;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 13px;
+        }
+
+        .alt-languages-label {
+            color: #bbb;
+            font-weight: 600;
+            margin-right: 4px;
+        }
+
+        .alt-lang-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background-color: #1f242d;
+            color: #ffdd00;
+            border: 1px solid #3a414e;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 12px;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .alt-lang-pill:hover {
+            background-color: #ffdd00;
+            color: #000000;
+            border-color: #ffdd00;
+        }
+
         .related-section { margin-top: 40px; padding: 20px; }
         .related-grid { display: flex; gap: 15px; overflow-x: auto; padding-bottom: 20px; }
         .related-grid a img { width: 150px; height: 225px; object-fit: cover; border-radius: 8px; transition: 0.3s; }
@@ -201,6 +243,8 @@ nav a:hover {
             </button>
         </div>
 
+        <div id="alt-languages-bar" class="alt-languages-bar" aria-live="polite"></div>
+
         <div class="movie-info-block" style="margin-top:20px; background:#1a1a1a; padding:20px; border-radius:8px;">
             <h1 id="movie-title">Classic Movie Stream</h1>
             <p id="movie-meta" style="color:#e50914; font-weight:bold; margin: 10px 0;">Restored Golden Age Cinema</p>
@@ -214,6 +258,7 @@ nav a:hover {
                 <div><strong style="color:#888;">Director:</strong><br><span id="movie-director">Loading...</span></div>
                 <div><strong style="color:#888;">Starring:</strong><br><span id="movie-cast">Loading...</span></div>
                 <div><strong style="color:#888;">Release Year:</strong><br><span id="movie-year">Loading...</span></div>
+                <div><strong style="color:#888;">Language:</strong><br><span id="movie-language">English</span></div>
                 <div><strong style="color:#888;">Archive Status:</strong><br><span id="movie-license">Public Domain / Stream</span></div>
             </div>
 
@@ -256,6 +301,71 @@ nav a:hover {
                 return genres.split(',').map(g => g.trim().toLowerCase());
             }
             return [];
+        }
+
+        function normalizeLanguages(movie) {
+            if (!movie || !movie.language) return ['English'];
+            if (Array.isArray(movie.language)) {
+                const cleaned = movie.language.map(l => String(l).trim()).filter(Boolean);
+                return cleaned.length > 0 ? cleaned : ['English'];
+            }
+            if (typeof movie.language === 'string') {
+                const parts = movie.language.split(/[,/]/).map(l => l.trim()).filter(Boolean);
+                return parts.length > 0 ? parts : ['English'];
+            }
+            return ['English'];
+        }
+
+        function getCanonicalMatchKey(movie) {
+            if (!movie || !movie.title) return '';
+            let base = String(movie.title).split('|')[0];
+            base = base.replace(/\[[^\]]*\]/g, ' ');
+            base = base.replace(/\(\d{4}\)/g, ' ');
+            base = base.replace(/\bfull movie\b/gi, ' ');
+            base = base.replace(/\b(english|spanish|espanol|español|italian|italiano|french|francais|français|german|deutsch|dubbed|subbed|subtitles)\b/gi, ' ');
+            base = base.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+            const yr = movie.year ? String(movie.year).trim() : '';
+            return `${base}::${yr}`;
+        }
+
+        function renderAlternateLanguages(allMovies, currentMovie) {
+            const bar = document.getElementById('alt-languages-bar');
+            if (!bar || !Array.isArray(allMovies) || !currentMovie) return;
+
+            const targetKey = getCanonicalMatchKey(currentMovie);
+            if (!targetKey || targetKey.startsWith('::')) {
+                bar.style.display = 'none';
+                return;
+            }
+
+            const siblings = allMovies.filter(m =>
+                m &&
+                m.id &&
+                String(m.id) !== String(currentMovie.id) &&
+                getCanonicalMatchKey(m) === targetKey
+            );
+
+            if (siblings.length === 0) {
+                bar.style.display = 'none';
+                return;
+            }
+
+            bar.innerHTML = '';
+            const label = document.createElement('span');
+            label.className = 'alt-languages-label';
+            label.innerHTML = '<i class="fas fa-language"></i> Also available in:';
+            bar.appendChild(label);
+
+            siblings.forEach(sib => {
+                const langs = normalizeLanguages(sib);
+                const pill = document.createElement('a');
+                pill.className = 'alt-lang-pill';
+                pill.href = `movie-details.html?id=${encodeURIComponent(sib.id)}`;
+                pill.innerHTML = `<i class="fas fa-play-circle"></i> ${langs.join(' / ')}`;
+                bar.appendChild(pill);
+            });
+
+            bar.style.display = 'flex';
         }
 
         function getWatchlistIds() {
@@ -384,6 +494,14 @@ nav a:hover {
                 if (movie) {
                     const cleanTitle = movie.title ? movie.title.split('|')[0].trim() : 'Movie';
                     const releaseYear = movie.year ? `(${movie.year})` : '';
+                    const langs = normalizeLanguages(movie);
+                    const primaryLang = langs[0] || 'English';
+                    const langDisplay = langs.join(', ');
+                    const nonEnglishTag = langs.some(l => l.toLowerCase() !== 'english')
+                        ? ` [${langs.filter(l => l.toLowerCase() !== 'english').join(' / ')}]`
+                        : '';
+                    const fullDisplayTitle = `${cleanTitle}${nonEnglishTag}`.trim();
+
                     const iframe = document.getElementById('movie-iframe');
                     let embedUrl = "";
 
@@ -401,7 +519,7 @@ nav a:hover {
                     }
                     iframe.src = embedUrl;
 
-                    document.title = `${cleanTitle} ${releaseYear} Watch Stream Online | MovieHub`;
+                    document.title = `${fullDisplayTitle} ${releaseYear} Watch Stream Online | MovieHub`;
                     
                     const descText = movie.description ? movie.description.substring(0, 155).trim() + '...' : 'Stream classic movies online on MovieHub.';
                     const metaDescriptionElement = document.getElementById('meta-description');
@@ -409,23 +527,24 @@ nav a:hover {
                         metaDescriptionElement.setAttribute('content', descText);
                     }
                     
-                    document.getElementById('og-title').setAttribute('content', `${cleanTitle} ${releaseYear}`);
+                    document.getElementById('og-title').setAttribute('content', `${fullDisplayTitle} ${releaseYear}`.trim());
                     document.getElementById('og-description').setAttribute('content', descText);
                     document.getElementById('og-url').setAttribute('content', cleanCanonicalUrl);
-                    document.getElementById('twitter-title').setAttribute('content', `${cleanTitle} ${releaseYear}`);
+                    document.getElementById('twitter-title').setAttribute('content', `${fullDisplayTitle} ${releaseYear}`.trim());
                     document.getElementById('twitter-description').setAttribute('content', descText);
 
                     const genreDisplay = Array.isArray(movie.genres) 
                         ? movie.genres.join(', ') 
                         : (movie.genres || 'Classics');
 
-                    document.getElementById('movie-title').innerText = cleanTitle;
-                    document.getElementById('movie-meta').innerText = `${movie.year || 'N/A'} | ${movie.quality || 'HD'} | ${genreDisplay}`;
+                    document.getElementById('movie-title').innerText = fullDisplayTitle;
+                    document.getElementById('movie-meta').innerText = `${movie.year || 'N/A'} | ${movie.quality || 'HD'} | ${primaryLang} | ${genreDisplay}`;
                     document.getElementById('movie-desc').innerText = movie.description || 'No overview available for this title.';
 
                     document.getElementById('movie-director').innerText = movie.director || 'N/A';
                     document.getElementById('movie-cast').innerText = Array.isArray(movie.cast) ? movie.cast.join(', ') : (movie.cast || 'N/A');
                     document.getElementById('movie-year').innerText = movie.year || 'N/A';
+                    document.getElementById('movie-language').innerText = langDisplay;
                     
                     const triviaContainer = document.getElementById('movie-trivia');
                     if (movie.trivia && Array.isArray(movie.trivia) && movie.trivia.length > 0) {
@@ -455,8 +574,9 @@ nav a:hover {
                         script.textContent = JSON.stringify({
                             "@context": "https://schema.org",
                             "@type": "VideoObject",
-                            "name": cleanTitle,
+                            "name": fullDisplayTitle,
                             "description": movie.description || "",
+                            "inLanguage": primaryLang,
                             "thumbnailUrl": formattedThumbnail ? [formattedThumbnail] : [],
                             "uploadDate": movie.year ? `${movie.year}-01-01T08:00:00+00:00` : "1950-01-01T08:00:00+00:00",
                             "contentUrl": cleanCanonicalUrl,
@@ -470,6 +590,12 @@ nav a:hover {
                         document.head.appendChild(script);
                     } catch (schemaErr) {
                         console.warn("Schema injection skipped:", schemaErr);
+                    }
+
+                    try {
+                        renderAlternateLanguages(movies, movie);
+                    } catch (langErr) {
+                        console.warn("Alternate languages failed to load:", langErr);
                     }
 
                     try {

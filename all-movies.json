@@ -1,5 +1,202 @@
 [
     {
+        "id": "the-block-island-sound-2020",
+        "title": "The Block Island Sound (2020) | Sci-Fi Horror",
+        "year": 2020,
+        "director": "Kevin McManus, Matthew McManus",
+        "cast": [
+            "Chris Sheffield",
+            "Michaela McManus",
+            "Neville Archambault",
+            "Jim Cummings",
+            "Matilda Lawler"
+        ],
+        "quality": "HD",
+        "genres": "Horror, Sci-Fi, Thriller",
+        "language": [
+            "English"
+        ],
+        "description": "Strange wildlife die-offs and eerie occurrences hit Block Island as a fisherman's family uncovers unsettling truths behind his sudden behavioral changes.",
+        "embedId": "16909997771302",
+        "source": "ok.ru",
+        "posterUrl": "images/the-block-island-sound-2020.jpg"
+    },
+    {
+        "id": "they-live-1988-spanish",
+        "title": "Están Vivos | They Live (1988) | Spanish Edition",
+        "year": 1988,
+        "director": "John Carpenter",
+        "cast": [
+            "Roddy Piper",
+            "Keith David",
+            "Meg Foster",
+            "George 'Buck' Flower",
+            "Peter Jason"
+        ],
+        "quality": "HD",
+        "genres": "Sci-Fi, Action, Horror",
+        "language": [
+            "Spanish"
+        ],
+        "description": "A drifter finds sunglasses that reveal hidden aliens and subliminal control messages in everyday life. Spanish-language edition.",
+        "embedId": "1105564600893",
+        "source": "ok.ru",
+        "posterUrl": "images/they-live-1988-spanish.jpg"
+    },
+    {
+        "id": "gorillas-in-the-mist-1988-spanish",
+        "title": "Gorilas en la niebla | Gorillas in the Mist (1988) | Español Latino",
+        "year": 1988,
+        "director": "Michael Apted",
+        "cast": [
+            "Sigourney Weaver",
+            "Bryan Brown",
+            "Julie Harris",
+            "John Omirah Miluwi",
+            "Iain Cuthbertson"
+        ],
+        "quality": "HD",
+        "genres": "Biography, Drama, Adventure",
+        "language": [
+            "Spanish"
+        ],
+        "description": "Naturalist Dian Fossey travels to central Africa to study endangered mountain gorillas and fights to protect them from poachers. Latin American Spanish dubbed edition.",
+        "embedId": "3791639808692",
+        "source": "ok.ru",
+        "posterUrl": "images/gorillas-in-the-mist-1988-spanish.jpg"
+    },
+    {
+        "id": "no-entres-2024-spanish",
+        "title": "No entres | Do Not Enter (2024) | Español Latino",
+        "year": 2024,
+        "director": "Hugo Cardozo",
+        "cast": [
+            "Lucas Caballero",
+            "Pablo Martínez",
+            "Rafael Alfaro",
+            "Lara Chamorro",
+            "Andy Romero"
+        ],
+        "quality": "HD",
+        "genres": "Horror, Thriller",
+        "language": [
+            "Spanish"
+        ],
+        "description": "Two young YouTubers return to a mysterious house after faking paranormal footage and find themselves trapped inside by dark forces. Spanish-language edition.",
+        "embedId": "17609320630913",
+        "source": "ok.ru",
+        "posterUrl": "images/no-entres-2024-spanish.jpg"
+    },
+    {
+        "id": "mechanic-resurrection-2016-spanish",
+        "title": "Mechanic: Resurrection (2016) | Español Latino",
+        "year": 2016,
+        "director": "Dennis Gansel",
+        "cast": [
+            "Jason Statham",
+            "Jessica Alba",
+            "Tommy Lee Jones",
+            "Michelle Yeoh",
+            "Sam Hazeldine"
+        ],
+        "quality": "HD",
+        "genres": "Action, Crime, Thriller",
+        "language": [
+            "Spanish"
+        ],
+        "description": "Living quietly in Rio de Janeiro after faking his death, hitman Arthur Bishop is forced back into action when an old enemy kidnaps the woman he loves. Latin American Spanish dubbed edition.",
+        "embedId": "7722431023700",
+        "source": "ok.ru",
+        "posterUrl": "images/mechanic-resurrection-2016-spanish.jpg"
+    },
+    {
+        "id": "12-rounds-2-reloaded-2013-spanish",
+        "title": "12 Desafíos 2: Recargado | 12 Rounds 2: Reloaded (2013) | Español Latino",
+        "year": 2013,
+        "director": "Roel Reiné",
+        "cast": [
+            "Randy Orton",
+            "Brian Markinson",
+            "Tom Stevens",
+            "Cindy Busby",
+            "Venus Terzo",
+            "Sean Rogerson"
+        ],
+        "quality": "HD",
+        "genres": "Action, Thriller",
+        "language": [
+            "Spanish"
+        ],
+        "description": "A paramedic is forced by a vengeful stranger from his past to complete twelve high-stakes challenges to save his kidnapped wife. Latin American Spanish dubbed edition.",
+        "embedId": "7716268739156",
+        "source": "ok.ru",
+        "posterUrl": "images/12-rounds-2-reloaded-2013-spanish.jpg"
+    },
+    {
+        "id": "brubaker-1980-spanish",
+        "title": "Brubaker (1980) | Español Latino",
+        "year": 1980,
+        "director": "Stuart Rosenberg",
+        "cast": [
+            "Robert Redford",
+            "Yaphet Kotto",
+            "Jane Alexander",
+            "Murray Hamilton",
+            "David Keith",
+            "Morgan Freeman"
+        ],
+        "quality": "HD",
+        "genres": "Drama, Crime",
+        "language": [
+            "Spanish"
+        ],
+        "description": "A reform-minded new prison warden goes undercover among inmates to expose corruption inside an Arkansas penal farm. Latin American Spanish dubbed edition.",
+        "embedId": "3501888834228",
+        "source": "ok.ru",
+        "posterUrl": "images/brubaker-1980-spanish.jpg"
+    },
+    {
+        "id": "meet-joe-black-1998-russian",
+        "title": "Знакомьтесь, Джо Блэк | Meet Joe Black (1998) | Russian Edition",
+        "year": 1998,
+        "director": "Martin Brest",
+        "cast": [
+            "Brad Pitt",
+            "Anthony Hopkins",
+            "Claire Forlani",
+            "Jake Weber",
+            "Marcia Gay Harden"
+        ],
+        "quality": "HD",
+        "genres": "Drama, Fantasy, Romance",
+        "language": [
+            "Russian"
+        ],
+        "description": "Death takes the form of a handsome young man to experience life on Earth and asks a wealthy media mogul to act as his guide—until he falls in love with the mogul's daughter. Russian dubbed edition.",
+        "embedId": "11065549851186",
+        "source": "ok.ru",
+        "posterUrl": "images/meet-joe-black-1998-russian.jpg"
+    },
+    {
+        "id": "the-screaming-skull-1958",
+        "title": "The Screaming Skull (1958) Full Movie | John Hudson, Peggy Webber & Alex Nicol | Classic 1950s Horror",
+        "year": 1958,
+        "director": "Alex Nicol",
+        "cast": "John Hudson, Peggy Webber, Russ Conway, Tony Johnson, Alex Nicol",
+        "quality": "HD",
+        "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller",
+            "Classics"
+        ],
+        "topPick": "N",
+        "description": "A newlywed woman with a fragile past moves into her husband's isolated mansion, where terrifying appearances of a human skull lead her to suspect she is being haunted—or driven mad—by the ghost of his dead first wife. Directed by Alex Nicol. Watch more on MovieHub: https://moviehub.uk/",
+        "embedId": "v7gy7z6",
+        "source": "rumble",
+        "posterUrl": "images/the screaming skull 1958.jpg"
+    },
+    {
         "id": "paris-underground-1945",
         "title": "Paris Underground (1945) Full Movie | Constance Bennett & Gracie Fields | Classic WWII Drama",
         "year": 1945,

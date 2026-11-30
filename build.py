@@ -18,6 +18,18 @@ def sanitize_filename(name):
     return re.sub(r'[:\\/*?"<>|]', '-', name)
 
 
+def normalize_languages(movie):
+    """Return a non-empty list of languages for a movie, defaulting to ['English']."""
+    raw_lang = movie.get('language')
+    if isinstance(raw_lang, list):
+        cleaned = [str(x).strip() for x in raw_lang if str(x).strip()]
+        return cleaned if cleaned else ['English']
+    if isinstance(raw_lang, str) and raw_lang.strip():
+        parts = [p.strip() for p in re.split(r'[,/]', raw_lang) if p.strip()]
+        return parts if parts else ['English']
+    return ['English']
+
+
 def resolve_poster_url(poster_url):
     if not poster_url:
         return DEFAULT_POSTER
@@ -33,9 +45,15 @@ def build_share_page(movie, safe_id):
     raw_title = movie.get('title') or 'Classic Movie'
     clean_title = re.sub(r'\s*\(\d{4}\)\s*$', '', raw_title.split('|')[0]).strip()
     year = movie.get('year')
-    display_title = f"{clean_title} ({year})" if year else clean_title
+    langs = normalize_languages(movie)
+    non_english_langs = [lang for lang in langs if lang.lower() != 'english']
+    lang_suffix = f" [{' / '.join(non_english_langs)}]" if non_english_langs else ""
+
+    display_title = f"{clean_title} ({year}){lang_suffix}" if year else f"{clean_title}{lang_suffix}"
 
     raw_desc = (movie.get('description') or DEFAULT_DESC).strip()
+    if non_english_langs and raw_desc == DEFAULT_DESC:
+        raw_desc = f"{', '.join(non_english_langs)} version — {raw_desc}"
     short_desc = (raw_desc[:155].strip() + '...') if len(raw_desc) > 155 else raw_desc
 
     share_url = f"{BASE_URL}{SHARE_DIR}/{safe_id}.html"

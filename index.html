@@ -51,7 +51,7 @@
             padding-bottom: 50px;
         }
 
-        /* COMPACT HEADER: Left Logo + Centered Title + Search Row (Share | Search | Support Us) */
+        /* COMPACT HEADER: Left Logo + Centered Title + Search Row (Share | Search | Language | Support Us) */
         header {
             background-color: rgba(0, 0, 0, 0.96);
             padding: 10px 32px;
@@ -89,17 +89,18 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            flex-wrap: wrap;
             gap: 10px;
             width: 100%;
-            max-width: 680px;
+            max-width: 780px;
         }
 
         .search-container {
             position: relative;
             display: flex;
             align-items: center;
-            flex: 1 1 280px;
-            max-width: 340px;
+            flex: 1 1 240px;
+            max-width: 320px;
         }
 
         .search-container input {
@@ -134,6 +135,27 @@
             color: var(--text-secondary);
             display: none;
             font-weight: bold;
+        }
+
+        .language-filter-select {
+            height: 35px;
+            padding: 0 10px;
+            border-radius: 6px;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border: 1px solid var(--gold-accent);
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        .language-filter-select:focus {
+            background-color: #222222;
+            border-color: #ffe84d;
+            box-shadow: 0 0 0 2px rgba(255, 221, 0, 0.28);
         }
 
         @keyframes supportWiggle {
@@ -378,6 +400,22 @@
             z-index: 10;
         }
 
+        .lang-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            background-color: rgba(229, 9, 20, 0.92);
+            color: #ffffff;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 2px 7px;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            pointer-events: none;
+            z-index: 5;
+        }
+
         .movie-card-link {
             text-decoration: none;
             color: var(--text-color);
@@ -497,6 +535,11 @@
                 <span id="clear-search">&times;</span>
             </div>
 
+            <select id="language-filter" class="language-filter-select" aria-label="Filter by language">
+                <option value="all">🌐 All Languages</option>
+                <option value="english">English</option>
+            </select>
+
             <a href="https://buymeacoffee.com" target="_blank" rel="noopener noreferrer" class="support-btn" title="Enjoying the free classics? Support MovieHub">
                 ☕ Support Us
             </a>
@@ -513,6 +556,62 @@
         const WATCHLIST_KEY = 'moviehub_watchlist_v1';
         let allMoviesData = [];
         let currentEra = 'all';
+        let currentLanguage = 'all';
+
+        function normalizeLanguages(movie) {
+            if (!movie || !movie.language) return ['English'];
+            if (Array.isArray(movie.language)) {
+                const cleaned = movie.language.map(l => String(l).trim()).filter(Boolean);
+                return cleaned.length > 0 ? cleaned : ['English'];
+            }
+            if (typeof movie.language === 'string') {
+                const parts = movie.language.split(/[,/]/).map(l => l.trim()).filter(Boolean);
+                return parts.length > 0 ? parts : ['English'];
+            }
+            return ['English'];
+        }
+
+        function isEnglishMovie(movie) {
+            const langs = normalizeLanguages(movie).map(l => l.toLowerCase());
+            return langs.includes('english');
+        }
+
+        function compareEnglishFirst(a, b) {
+            const aEng = isEnglishMovie(a) ? 0 : 1;
+            const bEng = isEnglishMovie(b) ? 0 : 1;
+            if (aEng !== bEng) return aEng - bEng;
+            return String(a.title || '').localeCompare(String(b.title || ''));
+        }
+
+        function populateLanguageFilter(movies) {
+            const select = document.getElementById('language-filter');
+            if (!select) return;
+
+            const prevValue = currentLanguage;
+            const extraLangs = new Set();
+
+            (movies || []).forEach(m => {
+                normalizeLanguages(m).forEach(lang => {
+                    if (lang.toLowerCase() !== 'english') {
+                        extraLangs.add(lang);
+                    }
+                });
+            });
+
+            const sortedExtras = Array.from(extraLangs).sort((a, b) => a.localeCompare(b));
+            select.innerHTML = '<option value="all">🌐 All Languages</option><option value="english">English</option>';
+
+            sortedExtras.forEach(lang => {
+                const opt = document.createElement('option');
+                opt.value = lang.toLowerCase();
+                opt.textContent = lang;
+                select.appendChild(opt);
+            });
+
+            const hasPrev = Array.from(select.options).some(o => o.value === prevValue);
+            select.value = hasPrev ? prevValue : 'all';
+            currentLanguage = select.value;
+        }
 
         function getWatchlistIds() {
             try {
@@ -587,6 +686,15 @@
 
             const wrap = document.createElement('div');
             wrap.className = 'movie-card-wrap';
+
+            const langs = normalizeLanguages(movie);
+            const nonEnglishLangs = langs.filter(l => l.toLowerCase() !== 'english');
+            if (nonEnglishLangs.length > 0) {
+                const badge = document.createElement('span');
+                badge.className = 'lang-badge';
+                badge.textContent = nonEnglishLangs.join(' / ');
+                wrap.appendChild(badge);
+            }
 
             const link = document.createElement('a');
             link.className = 'movie-card-link';
@@ -669,8 +777,10 @@
 
         function applyCurrentView() {
             const searchInput = document.getElementById('search-input');
+            const langSelect = document.getElementById('language-filter');
             const clearBtn = document.getElementById('clear-search');
             const term = (searchInput ? searchInput.value : '').toLowerCase().trim();
+            currentLanguage = langSelect ? langSelect.value : 'all';
 
             if (clearBtn) {
                 clearBtn.style.display = term.length > 0 ? 'block' : 'none';
@@ -678,20 +788,28 @@
 
             const hasSearch = term.length > 0;
             const hasEra = currentEra !== 'all';
+            const hasLang = currentLanguage !== 'all';
 
-            if (hasSearch || hasEra) {
-                const filtered = allMoviesData.filter(m => {
-                    if (!matchesEra(m, currentEra)) return false;
-                    if (!hasSearch) return true;
-                    const titleMatch = String(m.title || '').toLowerCase().includes(term);
-                    const directorMatch = String(m.director || '').toLowerCase().includes(term);
-                    const yearMatch = String(m.year || '').toLowerCase().includes(term);
-                    const castText = Array.isArray(m.cast) ? m.cast.join(' ') : String(m.cast || '');
-                    const castMatch = castText.toLowerCase().includes(term);
-                    return titleMatch || directorMatch || yearMatch || castMatch;
-                });
+            if (hasSearch || hasEra || hasLang) {
+                const filtered = allMoviesData
+                    .filter(m => {
+                        if (!matchesEra(m, currentEra)) return false;
+                        if (hasLang) {
+                            const movieLangs = normalizeLanguages(m).map(l => l.toLowerCase());
+                            if (!movieLangs.includes(currentLanguage.toLowerCase())) return false;
+                        }
+                        if (!hasSearch) return true;
+                        const titleMatch = String(m.title || '').toLowerCase().includes(term);
+                        const directorMatch = String(m.director || '').toLowerCase().includes(term);
+                        const yearMatch = String(m.year || '').toLowerCase().includes(term);
+                        const castText = Array.isArray(m.cast) ? m.cast.join(' ') : String(m.cast || '');
+                        const castMatch = castText.toLowerCase().includes(term);
+                        const langMatch = normalizeLanguages(m).join(' ').toLowerCase().includes(term);
+                        return titleMatch || directorMatch || yearMatch || castMatch || langMatch;
+                    })
+                    .sort(compareEnglishFirst);
 
-                renderFilteredResults(filtered, term, currentEra);
+                renderFilteredResults(filtered, term, currentEra, currentLanguage);
             } else {
                 renderShelves(allMoviesData);
             }
@@ -699,25 +817,42 @@
 
         function resetAllFilters() {
             const searchInput = document.getElementById('search-input');
+            const langSelect = document.getElementById('language-filter');
             const clearBtn = document.getElementById('clear-search');
             if (searchInput) searchInput.value = '';
+            if (langSelect) langSelect.value = 'all';
             if (clearBtn) clearBtn.style.display = 'none';
             currentEra = 'all';
+            currentLanguage = 'all';
             renderShelves(allMoviesData);
         }
 
-        function renderFilteredResults(movies, term, era) {
+        function renderFilteredResults(movies, term, era, lang) {
             const container = document.getElementById('shelf-container');
             container.innerHTML = '';
 
             const section = document.createElement('section');
             section.className = 'shelf';
 
-            const headingText = term
-                ? `Search Results for "${term}"`
-                : `${getEraLabel(era)} Collection`;
+            const langLabel = lang && lang !== 'all'
+                ? lang.charAt(0).toUpperCase() + lang.slice(1)
+                : '';
 
-            const countLabel = `${movies.length} ${movies.length === 1 ? 'movie' : 'movies'} found${era !== 'all' && term ? ' in ' + getEraLabel(era) : ''}`;
+            let headingText = 'Filtered Movies';
+            if (term) {
+                headingText = `Search Results for "${term}"`;
+            } else if (era !== 'all' && langLabel) {
+                headingText = `${getEraLabel(era)} (${langLabel})`;
+            } else if (era !== 'all') {
+                headingText = `${getEraLabel(era)} Collection`;
+            } else if (langLabel) {
+                headingText = `${langLabel} Movies`;
+            }
+
+            const parts = [`${movies.length} ${movies.length === 1 ? 'movie' : 'movies'} found`];
+            if (era !== 'all') parts.push(`in ${getEraLabel(era)}`);
+            if (langLabel) parts.push(`in ${langLabel}`);
+            const countLabel = parts.join(' ');
 
             const metaDiv = document.createElement('div');
             metaDiv.className = 'results-meta';
@@ -742,7 +877,7 @@
                 emptyBox.className = 'empty-state';
                 emptyBox.innerHTML = `
                     <h3>No matching films found</h3>
-                    <p>Try searching a different title, actor, director, or year, or clear the active filter.</p>
+                    <p>Try searching a different title, actor, director, year, or language, or clear the active filter.</p>
                 `;
                 section.appendChild(emptyBox);
             } else {
@@ -945,14 +1080,19 @@
             try {
                 const response = await fetch('/all-movies.json?t=' + new Date().getTime());
                 allMoviesData = await response.json();
+                populateLanguageFilter(allMoviesData);
             } catch (error) {
                 console.error("Error loading data:", error);
             }
 
             const searchInput = document.getElementById('search-input');
+            const langSelect = document.getElementById('language-filter');
             const clearBtn = document.getElementById('clear-search');
             if (searchInput) {
                 searchInput.addEventListener('input', applyCurrentView);
+            }
+            if (langSelect) {
+                langSelect.addEventListener('change', applyCurrentView);
             }
             if (clearBtn) {
                 clearBtn.addEventListener('click', () => {
