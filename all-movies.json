@@ -1,5 +1,157 @@
 [
     {
+        "id": "mrs-miniver-1942",
+        "title": "Mrs. Miniver (1942) Full Movie | Greer Garson & Walter Pidgeon | Classic War Drama",
+        "year": 1942,
+        "director": "William Wyler",
+        "cast": "Greer Garson, Walter Pidgeon, Teresa Wright, Dame May Whitty, Reginald Owen, Henry Travers, Richard Ney",
+        "quality": "HD",
+        "genres": "Drama, War, Romance, Classics",
+        "language": "English",
+        "topPick": "n",
+        "description": "A resilient middle-class Englishwoman holds her family and village together as World War II shatters their peaceful lives—from the Dunkirk evacuation to the terrifying nights of the Blitz. Starring Greer Garson and Walter Pidgeon.",
+        "embedId": "8549083712168",
+        "source": "ok.ru",
+        "posterUrl": "images/mrs-miniver-1942.jpg"
+    },
+    {
+        "id": "the-battle-of-the-sexes-1960",
+        "title": "The Battle of the Sexes (1960) Full Movie | Peter Sellers & Robert Morley | Classic British Comedy",
+        "year": 1960,
+        "director": "Charles Crichton",
+        "cast": "Peter Sellers, Robert Morley, Constance Cummings, Jameson Clark, Ernest Thesiger, Donald Pleasence",
+        "quality": "HD",
+        "genres": "Comedy, Classics",
+        "language": "English",
+        "topPick": "Y",
+        "description": "When an ambitious American efficiency expert tries to modernize a traditional Scottish tweed firm, the company's mild-mannered chief accountant plots her downfall using an old-fashioned murder scheme inspired by a James Thurber short story. Starring Peter Sellers and Robert Morley.",
+        "embedId": "8646145870504",
+        "source": "ok.ru",
+        "posterUrl": "images/the-battle-of-the-sexes-1960.jpg"
+    },
+    {
+        "id": "boys-town-1938",
+        "title": "Boys Town (1938) Full Movie | Spencer Tracy & Mickey Rooney | Classic Drama",
+        "year": 1938,
+        "director": "Norman Taurog",
+        "cast": "Spencer Tracy, Mickey Rooney, Henry Hull, Leslie Fenton, Gene Reynolds, Edward Norris, Addison Richards",
+        "quality": "HD",
+        "genres": "Drama, Biography, Family, Classics",
+        "language": "English",
+        "topPick": "n",
+        "description": "Inspired by the real-life work of Father Edward Flanagan, a compassionate priest builds a self-governing Nebraska community for troubled and homeless boys, facing his greatest test when a hardened young delinquent arrives. Starring Spencer Tracy and Mickey Rooney.",
+        "embedId": "8675707521704",
+        "source": "ok.ru",
+        "posterUrl": "images/boys-town-1938.jpg"
+    },
+    {
+        "id": "men-of-boys-town-1941",
+        "title": "Men of Boys Town (1941) Full Movie | Spencer Tracy & Mickey Rooney | Classic Drama",
+        "year": 1941,
+        "director": "Norman Taurog",
+        "cast": "Spencer Tracy, Mickey Rooney, Bobs Watson, Larry Nunn, Mary Nash, Henry O'Neill, Lee J. Cobb",
+        "quality": "HD",
+        "genres": "Drama, Family, Classics",
+        "language": "English",
+        "topPick": "N",
+        "description": "Father Edward Flanagan and young mayor Whitey Marsh fight to save a troubled reform-school boy while battling crippling financial debts that threaten the future of their famous Nebraska home for wayward youth. Starring Spencer Tracy and Mickey Rooney.",
+        "embedId": "8675794225832",
+        "source": "ok.ru",
+        "posterUrl": "images/men-of-boys-town-1941.jpg"
+    },
+    {
+        "id": "holiday-inn-1942-colorized",
+        "title": "Holiday Inn (1942) Full Movie Colorized | Bing Crosby & Fred Astaire | Classic Musical",
+        "year": 1942,
+        "director": "Mark Sandrich",
+        "cast": "Bing Crosby, Fred Astaire, Marjorie Reynolds, Virginia Dale, Walter Abel",
+        "quality": "1080p HD",
+        "genres": "Musical, Comedy, Classics",
+        "language": "English",
+        "topPick": "Y",
+        "description": "At an inn which is only open on holidays, a crooner and a hoofer vie for the affections of a beautiful up-and-coming performer. Featuring the timeless music of Irving Berlin.",
+        "embedId": "v767490",
+        "source": "rumble",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTIxNTk3NDQ5Ml5BMl5BanBnXkFtZTgwMjE4NTQzMjE@._V1_.jpg",
+        "duration": "1h 40min"
+    },
+    {
+        "id": "the-high-and-the-mighty-1954",
+        "title": "The High and the Mighty (1954) Full Movie | John Wayne & Robert Stack | Classic Aviation Disaster",
+        "year": 1954,
+        "director": "William A. Wellman",
+        "cast": "John Wayne, Claire Trevor, Laraine Day, Robert Stack, Jan Sterling, Phil Harris, Robert Newton",
+        "quality": "1080p HD",
+        "genres": "Drama, Action, Classics",
+        "language": "English",
+        "topPick": "n",
+        "description": "The High and the Mighty (1954). When a commercial flight from Honolulu to San Francisco experiences a mid-air engine disaster, veteran co-pilot Dan Roman (John Wayne) must fight to keep the plane aloft while the passengers and crew face their deepest fears. A legendary disaster drama featuring an iconic Oscar-winning score.",
+        "embedId": "v76bzqs",
+        "source": "rumble",
+        "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/904dbeaf020a027ef701e0d47859b4b1831d2209f7ad07f6da43f591270bd54d.jpg",
+        "duration": "2h 27min"
+    },
+    {
+        "id": "good-night-and-good-luck-2005",
+        "title": "Good Night, and Good Luck (2005) Full Movie | David Strathairn & George Clooney | Historical Drama",
+        "year": 2005,
+        "director": "George Clooney",
+        "cast": "David Strathairn, George Clooney, Robert Downey Jr., Patricia Clarkson, Frank Langella, Jeff Daniels",
+        "quality": "HD",
+        "genres": "Drama, History, Biography",
+        "language": "English",
+        "topPick": "n",
+        "description": "In 1950s America, legendary CBS broadcast journalist Edward R. Murrow and producer Fred Friendly take a courageous stand against Senator Joseph McCarthy's anti-communist witch hunts despite intense corporate and political pressure. Starring David Strathairn and George Clooney.",
+        "embedId": "https://ok.ru/video/87166787938968716678793896",
+        "source": "ok.ru",
+        "posterUrl": "images/good-night-and-good-luck-2005.jpg"
+    },
+    {
+        "id": "meet-me-in-st-louis-1944",
+        "title": "Meet Me in St. Louis (1944) Full Movie | Judy Garland & Margaret O'Brien | Classic Musical",
+        "year": 1944,
+        "director": "Vincente Minnelli",
+        "cast": "Judy Garland, Margaret O'Brien, Mary Astor, Leon Ames, Lucille Bremer, Tom Drake, Marjorie Main",
+        "quality": "HD",
+        "genres": "Musical, Comedy, Drama, Romance, Family, Classics",
+        "language": "English",
+        "topPick": "n",
+        "description": "In the year leading up to the 1904 St. Louis World's Fair, the close-knit Smith family navigates romance, growing pains, and heartache when a father's job transfer threatens to uproot them to New York. Starring Judy Garland and Margaret O'Brien.",
+        "embedId": "YOUR_OKRU_EMBED_ID",
+        "source": "ok.ru",
+        "posterUrl": "images/meet-me-in-st-louis-1944.jpg"
+    },
+    {
+        "id": "confessions-of-a-nazi-spy-1939",
+        "title": "Confessions of a Nazi Spy (1939) Full Movie | Edward G. Robinson | Classic Thriller",
+        "year": 1939,
+        "director": "Anatole Litvak",
+        "cast": "Edward G. Robinson, Francis Lederer, George Sanders, Paul Lukas, Henry O'Neill",
+        "quality": "HD",
+        "genres": "Thriller, Drama, War, Film Noir, Classics",
+        "language": "English",
+        "topPick": "N",
+        "description": "Based on actual FBI investigations, a determined federal agent uncovers and dismantles a sprawling Nazi espionage ring operating inside the United States prior to World War II. Starring Edward G. Robinson and George Sanders.",
+        "embedId": "8749655526056",
+        "source": "ok.ru",
+        "posterUrl": "images/confessions-of-a-nazi-spy-1939.jpg"
+    },
+    {
+        "id": "the-two-jakes-1990",
+        "title": "The Two Jakes (1990) | Full Neo-Noir Detective Sequel | Jack Nicholson & Harvey Keitel",
+        "year": 1990,
+        "director": "Jack Nicholson",
+        "cast": "Jack Nicholson, Harvey Keitel, Meg Tilly, Madeleine Stowe, Eli Wallach, Rubén Blades, Frederic Forrest, David Keith, Richard Farnsworth, Tracey Walter, Joe Mantell, Perry Lopez",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Mystery, Crime, Thriller, Drama",
+        "topPick": "n",
+        "description": "In post-war 1948 Los Angeles, private detective Jake Gittes takes a routine adultery case for a real-estate developer—only for a fatal shooting to uncover a crooked oil-rights scheme tied directly to Jake's own past in this 1990 neo-noir sequel to Chinatown directed by and starring Jack Nicholson.",
+        "embedId": "8758603156136",
+        "source": "ok.ru",
+        "posterUrl": "images/the-two-jakes-1990.jpg"
+    },
+    {
         "id": "side-street-1949",
         "title": "Side Street (1949) | Full Classic Film Noir Crime Drama | Farley Granger & Cathy O'Donnell",
         "year": 1949,
@@ -8613,18 +8765,6 @@
         "posterUrl": "images/rebel-moon-part-one-2023.jpg"
     },
     {
-        "id": "space-cowboys-2000",
-        "title": "Space Cowboys (2000) | Sci-Fi Adventure",
-        "year": 2000,
-        "director": "Clint Eastwood",
-        "quality": "1080p",
-        "genres": "Action, Adventure, Sci-Fi",
-        "description": "Four retired test pilots are recruited by NASA to repair an old Soviet satellite, forcing them to dust off their skills for one final mission into space.",
-        "embedId": "3618181155383",
-        "source": "ok.ru",
-        "posterUrl": "images/space-cowboys-2000.jpg"
-    },
-    {
         "id": "kellys-heroes-1970",
         "title": "Kelly's Heroes (1970) | Classic WWII War Comedy",
         "year": 1970,
@@ -9878,19 +10018,6 @@
         "posterUrl": "images/vampires uncut 1998.jpg"
     },
     {
-        "id": "the-high-and-the-mighty-1954",
-        "title": "The High and the Mighty (1954) Full Movie | John Wayne & Robert Stack | Classic Aviation Disaster",
-        "year": 1954,
-        "director": "William A. Wellman",
-        "quality": "1080p HD",
-        "duration": "2h 27min",
-        "genres": "Drama, Action, Classics",
-        "description": "The High and the Mighty (1954). When a commercial flight from Honolulu to San Francisco experiences a mid-air engine disaster, veteran co-pilot Dan Roman (John Wayne) must fight to keep the plane aloft while the passengers and crew face their deepest fears. A legendary disaster drama featuring an iconic Oscar-winning score.",
-        "embedId": "v76bzqs",
-        "source": "rumble",
-        "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/904dbeaf020a027ef701e0d47859b4b1831d2209f7ad07f6da43f591270bd54d.jpg"
-    },
-    {
         "id": "shane-1953",
         "title": "Shane (1953) Full Movie | Alan Ladd & Jack Palance | Classic Western",
         "year": 1953,
@@ -10114,16 +10241,18 @@
     },
     {
         "id": "the-bishops-wife-1947",
-        "title": "The Bishop's Wife (1947) Full Movie | Cary Grant, Loretta Young & David Niven | Holiday Classic",
+        "title": "The Bishop's Wife (1947) Full Movie | Cary Grant, Loretta Young & David Niven | Classic Fantasy",
         "year": 1947,
         "director": "Henry Koster",
-        "quality": "1080p HD",
-        "duration": "1h 49min",
-        "genres": "Comedy, Fantasy, Romance, Classics",
-        "description": "An angel helps a dejected Protestant bishop raise money for a new cathedral and, in the process, restores the bishop's priority to his wife and his community.",
+        "cast": "Cary Grant, Loretta Young, David Niven, Monty Woolley, James Gleason, Gladys Cooper, Elsa Lanchester",
+        "quality": "HD",
+        "genres": "Comedy, Drama, Fantasy, Romance, Classics",
+        "language": "English",
+        "topPick": "n",
+        "description": "An overwhelmed bishop obsessed with raising funds for a new cathedral prays for guidance, only to receive a charming angel who focuses on repairing the bishop's neglected marriage and helping everyone around him. Starring Cary Grant, Loretta Young, and David Niven.",
         "embedId": "v76758m",
         "source": "rumble",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjA1OTI2NjQxMF5BMl5BanBnXkFtZTgwODA2NDgyMTE@._V1_.jpg"
+        "posterUrl": "images/the-bishops-wife-1947.jpg"
     },
     {
         "id": "remember-the-night-1940",
@@ -10139,19 +10268,6 @@
         "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTIyNDYxMjc0OV5BMl5BanBnXkFtZTYwMTAwNTI5._V1_.jpg"
     },
     {
-        "id": "men-of-boys-town-1941",
-        "title": "Men of Boys Town (1941) Full Movie | Spencer Tracy & Mickey Rooney | Classic Drama",
-        "year": 1941,
-        "director": "Norman Taurog",
-        "quality": "1080p HD",
-        "duration": "1h 46min",
-        "genres": "Drama, Classics",
-        "description": "Father Flanagan and Whitey Marsh struggle to keep Boys Town afloat while dealing with a troubled youth and the financial burdens of the school.",
-        "embedId": "v7674mo",
-        "source": "rumble",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjdjNzZjYzktZjZjMS00MGY1LWJiMzgtZmJjNTlhOWRjZTc0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-    },
-    {
         "id": "borat-2006",
         "title": "Borat (2006) Full Movie | Sacha Baron Cohen | Cultural Learnings of America",
         "year": 2006,
@@ -10163,19 +10279,6 @@
         "embedId": "2440250198549",
         "source": "ok.ru",
         "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTk0MTQ3NDQ4Ml5BMl5BanBnXkFtZTcwOTQ3OTQzMw@@._V1_.jpg"
-    },
-    {
-        "id": "holiday-inn-1942-colorized",
-        "title": "Holiday Inn (1942) Full Movie Colorized | Bing Crosby & Fred Astaire | Classic Musical",
-        "year": 1942,
-        "director": "Mark Sandrich",
-        "quality": "1080p HD",
-        "duration": "1h 40min",
-        "genres": "Musical, Comedy, Classics",
-        "description": "At an inn which is only open on holidays, a crooner and a hoofer vie for the affections of a beautiful up-and-coming performer. Featuring the timeless music of Irving Berlin.",
-        "embedId": "v767490",
-        "source": "rumble",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTIxNTk3NDQ5Ml5BMl5BanBnXkFtZTgwMjE4NTQzMjE@._V1_.jpg"
     },
     {
         "id": "count-your-blessings-1959",
@@ -11209,20 +11312,20 @@
         "duration": "03:36:00"
     },
     {
-        "id": "All-The-Presidents-Men-(1976)-1080p",
-        "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/92/All_the_president%27s_men.jpg",
+        "id": "all-the-presidents-men-1976",
+        "title": "All the President's Men (1976) Full Movie | Robert Redford & Dustin Hoffman | Political Thriller",
         "year": 1976,
-        "title": "All The President's Men (1976) 1080p",
+        "director": "Alan J. Pakula",
+        "cast": "Robert Redford, Dustin Hoffman, Jack Warden, Martin Balsam, Hal Holbrook, Jason Robards",
+        "quality": "1080p",
+        "duration": "02:18:00",
+        "genres": "Drama, History, Thriller, Classics",
+        "language": "English",
+        "topPick": "Y",
         "description": "Based on the true story, this gripping political thriller follows Washington Post reporters Bob Woodward and Carl Bernstein as they investigate the Watergate scandal that eventually led to President Richard Nixon's resignation. Starring Robert Redford and Dustin Hoffman.",
         "embedId": "8749680888488",
-        "genres": [
-            "Drama",
-            "History",
-            "Thriller"
-        ],
         "source": "ok.ru",
-        "quality": "1080p",
-        "duration": "02:18:00"
+        "posterUrl": "images/all-the-presidents-men-1976.jpg"
     },
     {
         "id": "Cabaret-(1972)-1080p",
@@ -20268,18 +20371,19 @@
         "source": "ok.ru"
     },
     {
-        "id": "Space-Cowboys",
-        "posterUrl": "images/Space Cowboys.jpg",
+        "id": "space-cowboys-2000",
+        "title": "Space Cowboys (2000) Full Movie | Clint Eastwood, Tommy Lee Jones & Donald Sutherland | Sci-Fi Adventure",
         "year": 2000,
-        "title": "Space Cowboys",
-        "description": "When retired engineer Frank Corvin is called upon to rescue a failing satellite, he insists that his equally old teammates accompany him into space.",
+        "director": "Clint Eastwood",
+        "cast": "Clint Eastwood, Tommy Lee Jones, Donald Sutherland, James Garner, James Cromwell, Marcia Gay Harden",
+        "quality": "HD",
+        "genres": "Action, Adventure, Sci-Fi, Thriller",
+        "language": "English",
+        "topPick": "n",
+        "description": "When a vintage Soviet communications satellite threatens to crash to Earth, retired Air Force engineer Frank Corvin is called in to fix its antiquated guidance system—on the condition that his original 1950s test-pilot teammates fly the shuttle mission with him. Starring Clint Eastwood, Tommy Lee Jones, Donald Sutherland, and James Garner.",
         "embedId": "3618181155383",
-        "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-        ],
-        "source": "ok.ru"
+        "source": "ok.ru",
+        "posterUrl": "images/space-cowboys-2000.jpg"
     },
     {
         "id": "South-Solitary",
