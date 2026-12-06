@@ -1,5 +1,51 @@
 [
     {
+        "id": "son-of-the-morning-star-1991",
+        "title": "Son of the Morning Star (1991) Full Movie | Gary Cole & Rosanna Arquette | Historical Western",
+        "year": 1991,
+        "director": "Mike Robe",
+        "cast": "Gary Cole, Rosanna Arquette, Stanley Anderson, Edward Blatchford, Rodney A. Grant",
+        "quality": "HD",
+        "genres": "Western, Drama, History",
+        "language": "English",
+        "topPick": "y",
+        "description": "The epic story of General George Armstrong Custer, Crazy Horse, and the events leading up to the Battle of the Little Bighorn, told from the contrasting perspectives of Custer's wife Elizabeth and a young Cheyenne woman named Kate Bighead.",
+        "embedId": "1549203671679",
+        "source": "ok.ru",
+        "posterUrl": "images/son-of-the-morning-star-1991.jpg"
+    },
+    {
+        "id": "ghosts-of-mississippi-1996",
+        "title": "Ghosts of Mississippi (1996) Full Movie | Alec Baldwin, Whoopi Goldberg & James Woods | Legal Drama",
+        "year": 1996,
+        "director": "Rob Reiner",
+        "cast": "Alec Baldwin, Whoopi Goldberg, James Woods, Craig T. Nelson, William H. Macy, Virginia Madsen",
+        "quality": "HD",
+        "duration": "02:10:00",
+        "genres": "Drama, History, Crime, Thriller",
+        "language": "English",
+        "topPick": "n",
+        "description": "Decades after civil rights activist Medgar Evers is assassinated in 1963, a Mississippi prosecutor and Evers's widow team up in the late 1980s and 1990s to bring white supremacist Byron De La Beckwith back to trial for murder. Starring Alec Baldwin, Whoopi Goldberg, and James Woods.",
+        "embedId": "8267514907304",
+        "source": "ok.ru",
+        "posterUrl": "images/ghosts-of-mississippi-1996.jpg"
+    },
+    {
+        "id": "the-death-of-snow-white-2025",
+        "title": "The Death of Snow White (2025) Full Movie | Dark Fantasy Horror",
+        "year": 2025,
+        "director": "Jason Brooks",
+        "cast": "Sanae Loutsis, Tristan Nokes, Risa Mei, Chelsea Edmundson, Meredith Binder, Eric Barron",
+        "quality": "HD",
+        "genres": "Horror, Action, Fantasy",
+        "language": "English",
+        "topPick": "N",
+        "description": "Pursued by her stepmother for eternal beauty, Snow White flees into a terrifying forest and aligns with seven bloodthirsty dwarves - cold-blooded assassins with a knack for brutal killings. Her spirit is tested in this grim fairy tale.",
+        "embedId": "9654947220006",
+        "source": "ok.ru",
+        "posterUrl": "images/the-death-of-snow-white-2025.jpg"
+    },
+    {
         "id": "supergirl-2026-1080p-latino",
         "title": "Supergirl (2026) Película Completa | Audio Latino | Milly Alcock | Ciencia Ficción y Acción",
         "year": 2026,
@@ -6935,12 +6981,15 @@
         "title": "White Heat (1949) | Full Movie | James Cagney & Raoul Walsh",
         "year": 1949,
         "director": "Raoul Walsh",
+        "cast": "James Cagney, Virginia Mayo, Edmond O'Brien, Margaret Wycherly, Steve Cochran, John Archer",
         "quality": "HD",
         "genres": "Film Noir, Crime, Drama, Thriller, Classics",
+        "language": "English",
+        "topPick": "n",
         "description": "Watch the full feature film classic White Heat (1949). James Cagney delivers an iconic, unhinged performance as ruthless gang leader Cody Jarrett in Raoul Walsh's landmark crime masterpiece.",
-        "embedId": "1518312688329",
+        "embedId": "8437630765736",
         "source": "ok.ru",
-        "posterUrl": "images/White Heat (1949).jpg"
+        "posterUrl": "images/white-heat-1949.jpg"
     },
     {
         "id": "out-of-the-past-1947-clip",
@@ -20766,20 +20815,6 @@
             "Adventure",
             "Drama",
             "Thriller"
-        ],
-        "source": "ok.ru"
-    },
-    {
-        "id": "The Death of Snow White",
-        "posterUrl": "images/The Death of Snow White.jpg",
-        "year": 2025,
-        "title": "The Death of Snow White",
-        "description": "Pursued by her stepmother for eternal beauty, Snow White flees into a terrifying forest and aligns with seven bloodthirsty dwarves - cold-blooded assassins with a knack for brutal killings. Her spirit is tested in this grim fairy tale.",
-        "embedId": "9654947220006",
-        "genres": [
-            "Horror",
-            "Action",
-            "Fantasy"
         ],
         "source": "ok.ru"
     },
