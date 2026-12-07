@@ -1,5 +1,70 @@
 [
     {
+        "id": "third-time-lucky-1949",
+        "title": "Third Time Lucky (1949) Full Movie | Glynis Johns & Dermot Walsh | British Crime Noir",
+        "year": 1949,
+        "director": "Gordon Parry",
+        "cast": "Glynis Johns, Dermot Walsh, Charles Goldner, Harcourt Williams, Sebastian Cabot",
+        "quality": "HD",
+        "genres": "Film Noir, Crime, Drama, Classics",
+        "language": "English",
+        "topPick": "N",
+        "description": "A compulsive gambler convinces himself that a young woman he meets brings him winning luck, only to draw the dangerous attention of a ruthless rival and spiral into a high-stakes crime trap. Starring Glynis Johns, Dermot Walsh, and Charles Goldner. Watch more at https://moviehub.uk/",
+        "embedId": "8619875371621",
+        "source": "ok.ru",
+        "posterUrl": "images/third-time-lucky-1949.jpg",
+        "trivia": [
+            "Adapted by Gerald Butler from his 1941 novel 'They Cracked Her Glass Slipper' and produced by Mario Zampi.",
+            "Stars Glynis Johns alongside Dermot Walsh, with an early supporting turn by Sebastian Cabot.",
+            "Blends classic British post-war crime drama with tense gambling and flashback noir elements."
+        ]
+    },
+    {
+        "id": "the-glass-wall-1953",
+        "title": "The Glass Wall (1953) Full Movie | Vittorio Gassman & Gloria Grahame | Film Noir",
+        "year": 1953,
+        "director": "Maxwell Shane",
+        "cast": "Vittorio Gassman, Gloria Grahame, Ann Robinson, Douglas Spencer, Jerry Paris",
+        "quality": "HD",
+        "genres": "Film Noir, Crime, Drama, Classics",
+        "language": "English",
+        "topPick": "N",
+        "description": "In post-WWII New York City, a European refugee stows away and goes on the run with help from a streetwise outcast and jazz musicians to track down a witness who can save him from deportation. Starring Vittorio Gassman and Gloria Grahame. Watch more at https://moviehub.uk/",
+        "embedId": "1982115416677",
+        "source": "ok.ru",
+        "posterUrl": "images/the-glass-wall-1953.jpg"
+    },
+    {
+        "id": "turn-the-key-softly-1953",
+        "title": "Turn the Key Softly (1953) Full Movie | Yvonne Mitchell, Terence Morgan & Joan Collins | British Drama",
+        "year": 1953,
+        "director": "Jack Lee",
+        "cast": "Yvonne Mitchell, Terence Morgan, Joan Collins, Kathleen Harrison, Thora Hird",
+        "quality": "HD",
+        "genres": "Drama, Crime, Classics",
+        "language": "English",
+        "topPick": "N",
+        "description": "Three women walk out of a London prison on the same morning—each facing different temptations, family pressures, and past mistakes over the course of a single day. Starring Yvonne Mitchell, Terence Morgan, and Joan Collins. Watch more at https://moviehub.uk/",
+        "embedId": "2404441131621",
+        "source": "ok.ru",
+        "posterUrl": "images/turn-the-key-softly-1953.jpg"
+    },
+    {
+        "id": "the-narrow-margin-1952",
+        "title": "The Narrow Margin (1952) Full Movie | Charles McGraw, Marie Windsor & Jacqueline White | Film-Noir Classics",
+        "year": 1952,
+        "director": "Richard Fleischer",
+        "cast": "Charles McGraw, Marie Windsor, Jacqueline White, Gordon Gebert, Queenie Leonard",
+        "quality": "HD",
+        "genres": "Crime, Film-Noir, Thriller",
+        "language": "English",
+        "topPick": "N",
+        "description": "A tough police detective is assigned to protect a mobster's widow on a cross-country train ride so she can testify against the syndicate, while ruthless hitmen board the train to eliminate her. Starr,ing Charles McGraw, Marie Windsor, and Jacqueline White. Watch more at https://moviehub.uk/",
+        "embedId": "v7cko1e",
+        "source": "rumble",
+        "posterUrl": "images/the-narrow-margin-1952.jpg"
+    },
+    {
         "id": "the-real-tiger-2016",
         "title": "The Real Tiger (2016) Full Movie | Mahesh Babu & Samantha Ruth Prabhu | Hindi Dubbed Action",
         "year": 2016,
@@ -2487,21 +2552,23 @@
         "posterUrl": "images/five-minutes-to-live-1961.jpg"
     },
     {
-        "id": "raw-deal-1948",
-        "title": "Raw Deal (1948) Full Movie | Dennis O'Keefe & Claire Trevor | Classic Film Noir",
-        "year": 1948,
-        "director": "Anthony Mann",
-        "cast": "Dennis O'Keefe, Claire Trevor, Marsha Hunt, John Ireland, Raymond Burr, Curt Bois, Chili Williams",
+        "id": "the-killers-1946",
+        "title": "The Killers (1946) Full Movie | Burt Lancaster & Ava Gardner | Classic Film Noir",
+        "year": 1946,
+        "director": "Robert Siodmak",
+        "cast": "Burt Lancaster, Ava Gardner, Edmond O'Brien, Albert Dekker, Sam Levene",
         "quality": "HD",
-        "genres": "Film Noir, Crime, Drama, Classics",
-        "description": "Directed by Anthony Mann with stunning, high-contrast cinematography by John Alton, this 1948 Eagle-Lion classic noir stars Dennis O'Keefe as escaped convict Joe Sullivan. Double-crossed by his former syndicate boss (John Ireland) and accompanied by his loyal girlfriend Pat (Claire Trevor) alongside an innocent hostage (Marsha Hunt), Joe fights for survival and vengeance on a desperate, shadowy flight across state lines.",
-        "embedId": "v7gccxo",
+        "genres": "Film Noir, Crime, Drama",
+        "language": "English",
+        "topPick": "Y",
+        "description": "After an ex-boxer is murdered by hitmen in a small town, an insurance investigator uncovers a complex web of deceit, betrayal, and a deadly femme fatale. Starring Burt Lancaster and Ava Gardner. Watch more at https://moviehub.uk/",
+        "embedId": "YOUR_EMBED_ID_HERE",
         "source": "rumble",
-        "posterUrl": "images/raw-deal-1948.jpg",
+        "posterUrl": "images/the-killers-1946.jpg",
         "trivia": [
-            "Renowned for John Alton's signature expressionistic, shadowy cinematography, which defines the visual look of classic 1940s film noir.",
-            "Features a chilling early villain performance by Raymond Burr as the sadistic mob enforcer 'Spider'.",
-            "Directed by Anthony Mann, who helmed a legendary string of gritty 1940s noir masterpieces before transitioning to defining Westerns of the 1950s."
+            "Marked the feature film debut of Burt Lancaster, who was spotted by producer Mark Hellinger and cast as 'The Swede' before the movie even had a title.",
+            "Adapted from Ernest Hemingway's short story 'The Killers', expanding its brief opening scene into a sprawling noir mystery.",
+            "Earned four Academy Award nominations—including Best Director for Robert Siodmak—and featured Miklós Rózsa's memorable noir score."
         ]
     },
     {
@@ -3433,12 +3500,20 @@
         "title": "The Last Crooked Mile (1946) | Don 'Red' Barry & Ann Savage | Crime Noir",
         "year": 1946,
         "director": "Philip Ford",
+        "cast": "Don 'Red' Barry, Ann Savage, Adele Mara, Tom Powers, Sheldon Leonard",
         "quality": "HD",
         "genres": "Crime, Film-Noir, Drama, Mystery",
+        "language": "English",
+        "topPick": "Y",
         "description": "A private detective sets out to locate $300,000 in stolen bank loot after a getaway vehicle crashes, resulting in a dangerous web of betrayal, double-crosses, and murder. Starring Don 'Red' Barry, Ann Savage, and Adele Mara.",
         "embedId": "the-last-crooked-mile-1946",
         "source": "ok.ru",
-        "posterUrl": "images/the-last-crooked-mile-1946.jpg"
+        "posterUrl": "images/the-last-crooked-mile-1946.jpg",
+        "trivia": [
+            "Stars Ann Savage just a year after her iconic femme fatale turn in 'Detour' (1945), paired opposite Don 'Red' Barry.",
+            "Directed by Republic Pictures regular Philip Ford, who helmed numerous tight crime, mystery, and Western entries during the studio's 1940s and '50s run.",
+            "Features classic noir supporting presence from Sheldon Leonard and Tom Powers in a twist-heavy heist and murder investigation."
+        ]
     },
     {
         "id": "the-shaggy-dog-1959",
@@ -4613,12 +4688,20 @@
         "title": "Angel Face (1952) Full Movie | Robert Mitchum & Jean Simmons | Film Noir Classic",
         "year": 1952,
         "director": "Otto Preminger",
+        "cast": "Robert Mitchum, Jean Simmons, Mona Freeman, Herbert Marshall, Leon Ames, Barbara O'Neil",
         "quality": "HD",
         "genres": "Film Noir, Crime, Drama, Classics",
+        "language": "English",
+        "topPick": "Y",
         "description": "An ambitious ambulance driver becomes fatally entangled with a seductive, wealthy young woman whose innocent exterior hides a dark, psychotic obsession and lethal motives. Directed by Otto Preminger and starring Robert Mitchum, Jean Simmons, and Mona Freeman.",
         "embedId": "9136493693541",
         "source": "ok.ru",
-        "posterUrl": "images/angel-face-1952.jpg"
+        "posterUrl": "images/angel-face-1952.jpg",
+        "trivia": [
+            "Shot on a tight 18-day schedule in summer 1952 under RKO boss Howard Hughes, with Jean Simmons wearing a wig throughout after cutting her hair short to avoid being cast.",
+            "Famous for tense on-set friction between director Otto Preminger, Robert Mitchum, and Jean Simmons—including a notorious on-set slap during repeated takes.",
+            "Praised by leading noir critics and directors—including Jean-Luc Godard—for its chilling psychological turn and unforgettable cliffside climax."
+        ]
     },
     {
         "id": "play-misty-for-me-1971",
@@ -4829,48 +4912,55 @@
         "title": "Mysterious Intruder (1946) Full Movie | Richard Dix & Barton MacLane | Classic Film Noir",
         "year": 1946,
         "director": "William Castle",
+        "cast": "Richard Dix, Barton MacLane, Nina Foch, Mike Mazurki, Regis Toomey",
         "quality": "HD",
         "genres": "Film Noir, Crime, Mystery, Classics",
-        "description": "A shady private detective gets caught in a deadly web of extortion and murder while searching for missing rare wax recordings of an priceless singer. Directed by William Castle and starring Richard Dix, Barton MacLane, and Nina Foch. Watch more at https://moviehub.uk/",
+        "language": "English",
+        "topPick": "Y",
+        "description": "A shady private detective gets caught in a deadly web of extortion and murder while searching for missing rare wax recordings of a priceless singer. Directed by William Castle and starring Richard Dix, Barton MacLane, and Nina Foch. Watch more at https://moviehub.uk/",
         "embedId": "v7esxa4",
         "source": "rumble",
-        "posterUrl": "images/mysterious-intruder-1946.jpg"
+        "posterUrl": "images/mysterious-intruder-1946.jpg",
+        "trivia": [
+            "Part of Columbia Pictures' popular 'The Whistler' radio-inspired mystery and film noir series, with Richard Dix returning as detective Richard Marsdon.",
+            "Directed by William Castle early in his career, long before he became famous for horror gimmicks like Percepto and Emergo in the 1950s and '60s.",
+            "Features strong supporting noir turns from Barton MacLane as a relentless police inspector and Mike Mazurki."
+        ]
     },
     {
         "id": "high-wall-1947",
         "title": "High Wall (1947) Full Movie | Robert Taylor & Audrey Totter | Film Noir Thriller",
         "year": 1947,
         "director": "Curtis Bernhardt",
+        "cast": "Robert Taylor, Audrey Totter, Herbert Marshall, Dorothy Patrick, H.B. Warner",
         "quality": "HD",
         "genres": "Film Noir, Crime, Drama, Mystery",
+        "language": "English",
+        "topPick": "Y",
         "description": "An injured brain-damaged WWII veteran undergoing treatment in a psychiatric facility struggles to remember if he actually murdered his unfaithful wife. Starring Robert Taylor, Audrey Totter, and Herbert Marshall. Watch more at https://moviehub.uk/",
         "embedId": "8620007295589",
         "source": "ok.ru",
-        "posterUrl": "images/high-wall-1947.jpg"
+        "posterUrl": "images/high-wall-1947.jpg",
+        "trivia": [
+            "Adapted by Sydney Boehm and Lester Cole from the novel and stage play 'High Wall' by Alan R. Clark and William R. Burnett.",
+            "Teams Robert Taylor and Audrey Totter—two regular fixtures of late-1940s MGM crime and noir dramas—alongside veteran actor Herbert Marshall.",
+            "Blends post-war psychiatric trauma and medical mystery with classic 1940s murder-suspense tropes."
+        ]
     },
     {
         "id": "shadow-of-a-doubt-1943",
         "title": "Shadow of a Doubt (1943) Full Movie | Teresa Wright & Joseph Cotten | Hitchcock Classic Thriller",
         "year": 1943,
         "director": "Alfred Hitchcock",
+        "cast": "Teresa Wright, Joseph Cotten, Macdonald Carey, Henry Travers, Patricia Collinge",
         "quality": "HD",
         "genres": "Crime, Drama, Thriller",
+        "language": "English",
+        "topPick": "Y",
         "description": "A young woman discovers that her beloved visiting uncle may actually be a notorious serial killer known as the Merry Widow Murderer. Starring Teresa Wright, Joseph Cotten, and Macdonald Carey. Watch more at https://moviehub.uk/",
         "embedId": "10337242057243",
         "source": "ok.ru",
         "posterUrl": "images/shadow-of-a-doubt-1943.jpg"
-    },
-    {
-        "id": "the-killers-1946",
-        "title": "The Killers (1946) Full Movie | Burt Lancaster & Ava Gardner | Classic Film Noir",
-        "year": 1946,
-        "director": "Robert Siodmak",
-        "quality": "HD",
-        "genres": "Film Noir, Crime, Drama",
-        "description": "After an ex-boxer is murdered by hitmen in a small town, an insurance investigator uncovers a complex web of deceit, betrayal, and a deadly femme fatale. Starring Burt Lancaster and Ava Gardner. Watch more at https://moviehub.uk/",
-        "embedId": "YOUR_EMBED_ID_HERE",
-        "source": "rumble",
-        "posterUrl": "images/the-killers-1946.jpg"
     },
     {
         "id": "key-largo-1948",
@@ -6678,8 +6768,11 @@
         "title": "Shield for Murder (1954) Full Movie | Edmond O'Brien, Marla English & John Agar | Film-Noir Classics",
         "year": 1954,
         "director": "Edmond O'Brien, Howard W. Koch",
+        "cast": "Edmond O'Brien, Marla English, John Agar, Carolyn Jones, Emile Meyer",
         "quality": "HD",
         "genres": "Crime, Film-Noir, Thriller",
+        "language": "English",
+        "topPick": "Y",
         "description": "A corrupt police detective murders a bookie's runner and steals $25,000 to buy a suburban home for his nightclub singer girlfriend, triggering a deadly spiral as hitmen, his partner, and a witness close in. Starring Edmond O'Brien, Marla English, and John Agar. Watch more at https://moviehub.uk/",
         "embedId": "10344088668699",
         "source": "ok.ru",
@@ -6690,9 +6783,12 @@
         "title": "Somewhere in the Night (1946) Full Movie | John Hodiak, Nancy Guild & Richard Conte | Film-Noir Classics",
         "year": 1946,
         "director": "Joseph L. Mankiewicz",
+        "cast": "John Hodiak, Nancy Guild, Lloyd Nolan, Richard Conte, Josephine Hutchinson",
         "quality": "HD",
         "genres": "Crime, Film-Noir, Mystery",
-        "description": "A injured World War II veteran suffering from amnesia travels to Los Angeles to uncover his true identity, only to become entangled in a murder mystery involving missing Nazi loot. Starring John Hodiak, Nancy Guild, Lloyd Nolan, and Richard Conte. Watch more at https://moviehub.uk/",
+        "language": "English",
+        "topPick": "Y",
+        "description": "An injured World War II veteran suffering from amnesia travels to Los Angeles to uncover his true identity, only to become entangled in a murder mystery involving missing Nazi loot. Starring John Hodiak, Nancy Guild, Lloyd Nolan, and Richard Conte. Watch more at https://moviehub.uk/",
         "embedId": "10424368892443",
         "source": "ok.ru",
         "posterUrl": "images/somewhere-in-the-night-1946.jpg"
@@ -6732,18 +6828,6 @@
         "embedId": "16628688554534",
         "source": "ok.ru",
         "posterUrl": "images/pinocchio-unstrung-2026.jpg"
-    },
-    {
-        "id": "the-narrow-margin-1952",
-        "title": "The Narrow Margin (1952) Full Movie | Charles McGraw, Marie Windsor & Jacqueline White | Film-Noir Classics",
-        "year": 1952,
-        "director": "Richard Fleischer",
-        "quality": "HD",
-        "genres": "Crime, Film-Noir, Thriller",
-        "description": "A tough police detective is assigned to protect a mobster's widow on a cross-country train ride so she can testify against the syndicate, while ruthless hitmen board the train to eliminate her. Starr,ing Charles McGraw, Marie Windsor, and Jacqueline White. Watch more at https://moviehub.uk/",
-        "embedId": "v7cko1e",
-        "source": "rumble",
-        "posterUrl": "images/the-narrow-margin-1952.jpg"
     },
     {
         "id": "inglourious-basterds-2009",
