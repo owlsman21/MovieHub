@@ -71,7 +71,7 @@ nav a:hover {
         #movie-iframe { width: 100%; height: 100%; border: none; }
         #mega-shield { position: absolute; top: 0; right: 0; width: 25%; height: 20%; z-index: 10; background: transparent; cursor: default; display: none; }
 
-        /* PLAYER ACTION BAR (SHARE, WATCHLIST, SURPRISE ME) */
+        /* PLAYER ACTION BAR (SHARE, WATCHLIST, SURPRISE ME, BUY DVD) */
         .player-action-bar {
             max-width: 850px;
             margin: 14px auto 0;
@@ -92,6 +92,7 @@ nav a:hover {
             display: inline-flex;
             align-items: center;
             gap: 7px;
+            text-decoration: none;
             transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
         }
 
@@ -126,6 +127,19 @@ nav a:hover {
             background-color: #e50914;
             color: #ffffff;
             border-color: #e50914;
+        }
+
+        #dvd-buy-btn {
+            display: none;
+            background-color: #ff9900;
+            color: #000000;
+            border: 1px solid #ff9900;
+        }
+
+        #dvd-buy-btn:hover {
+            background-color: #ffad33;
+            border-color: #ffad33;
+            color: #000000;
         }
 
         /* ALTERNATE LANGUAGE VERSIONS BAR */
@@ -213,6 +227,14 @@ nav a:hover {
             background-color: #ffcc00;
             transform: scale(1.03);
         }
+
+        .amazon-disclosure {
+            text-align: center;
+            font-size: 12px;
+            color: #888888;
+            margin: 18px auto 10px;
+            padding: 0 15px;
+        }
     </style>
 </head>
 <body>
@@ -241,6 +263,9 @@ nav a:hover {
             <button type="button" id="random-movie-btn" class="player-action-btn">
                 <i class="fas fa-gift"></i> Surprise Me
             </button>
+            <a id="dvd-buy-btn" class="player-action-btn" href="#" target="_blank" rel="nofollow sponsored noopener">
+                <i class="fas fa-compact-disc"></i> Buy This Movie / DVD
+            </a>
         </div>
 
         <div id="alt-languages-bar" class="alt-languages-bar" aria-live="polite"></div>
@@ -282,6 +307,8 @@ nav a:hover {
                 <i class="fas fa-coffee"></i> Buy Me a Coffee
             </a>
         </div>
+
+        <p class="amazon-disclosure">As an Amazon Associate, MovieHub earns from qualifying purchases.</p>
 
         <div class="related-section">
             <h3>You Might Also Like</h3>
@@ -518,6 +545,16 @@ nav a:hover {
                         embedUrl = `https://rumble.com/embed/${movie.embedId}/?pub=4`;
                     }
                     iframe.src = embedUrl;
+
+                    const dvdBtn = document.getElementById('dvd-buy-btn');
+                    if (dvdBtn) {
+                        if (movie.amazonUrl && String(movie.amazonUrl).trim() !== '') {
+                            dvdBtn.href = String(movie.amazonUrl).trim();
+                            dvdBtn.style.display = 'inline-flex';
+                        } else {
+                            dvdBtn.style.display = 'none';
+                        }
+                    }
 
                     document.title = `${fullDisplayTitle} ${releaseYear} Watch Stream Online | MovieHub`;
                     
