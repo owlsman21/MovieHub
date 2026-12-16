@@ -1,12 +1,97 @@
 [
     {
+        "id": "klara-and-the-sun-2026",
+        "title": "Klara and the Sun (2026) Full Movie | Jenna Ortega & Amy Adams | Sci-Fi Drama",
+        "year": 2026,
+        "director": "Taika Waititi",
+        "cast": "Jenna Ortega, Amy Adams, Mia Tharia, Aran Murphy, Steve Buscemi, Natasha Lyonne",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Sci-Fi, Drama, Fantasy",
+        "category": "private",
+        "topPick": "N",
+        "description": "In a dystopian future, Klara, a solar-powered Artificial Friend designed to prevent loneliness, is chosen by a seriously ill teenage girl named Josie and becomes determined to save her and her heartbroken family from grief. Starring Jenna Ortega, Amy Adams, and Mia Tharia.",
+        "embedId": "18200932190758",
+        "source": "ok.ru",
+        "posterUrl": "images/klara-and-the-sun-2026.jpg",
+        "amazonUrl": ""
+    },
+    {
+        "id": "christmas-with-the-kranks-2004",
+        "title": "Christmas with the Kranks (2004) Full Movie | Tim Allen & Jamie Lee Curtis | Holiday Comedy",
+        "year": 2004,
+        "director": "Joe Roth",
+        "cast": "Tim Allen, Jamie Lee Curtis, Dan Aykroyd, M. Emmet Walsh, Elizabeth Franz, Erik Per Sullivan",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Holiday, Comedy,christmas, Family",
+        "category": "private",
+        "topPick": "N",
+        "description": "With their daughter away in Peru for the holidays, Luther and Nora Krank decide to skip Christmas altogether and book a Caribbean cruise—sparking an uproar among their festive neighbors until their daughter announces a last-minute visit home. Starring Tim Allen, Jamie Lee Curtis, and Dan Aykroyd.",
+        "embedId": "18200940579366",
+        "source": "ok.ru",
+        "posterUrl": "images/christmas-with-the-kranks-2004.jpg",
+        "amazonUrl": ""
+    },
+    {
+        "id": "dead-giveaway-2026",
+        "title": "Dead Giveaway (2026) Full Movie | Ruby Modine & Mikaela Hoover | Horror Comedy",
+        "year": 2026,
+        "director": "Ian Kimble",
+        "cast": "Ruby Modine, Mikaela Hoover, Scout Taylor-Compton, Buddy Caine, Suzann Toni Petrongolo, Andrew Vogel",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Horror, Comedy, Thriller",
+        "category": "private",
+        "topPick": "N",
+        "description": "After waking up from a blackout night of partying covered in blood with a dead man in her bed, a woman and her best friend must figure out what happened and hide the evidence before their 3:00 pm brunch. Starring Ruby Modine, Mikaela Hoover, and Scout Taylor-Compton.",
+        "embedId": "18200905583142",
+        "source": "ok.ru",
+        "posterUrl": "images/dead-giveaway-2026.jpg",
+        "amazonUrl": ""
+    },
+    {
+        "id": "the-12-days-of-christmas-eve-2022",
+        "title": "The 12 Days of Christmas Eve (2022) Full Movie | Kelsey Grammer & Spencer Grammer | Holiday Fantasy",
+        "year": 2022,
+        "director": "Dustin Rikert",
+        "cast": "Kelsey Grammer, Spencer Grammer, Mitch Poulos, Uschi Umscheid, Mark Jacobson, Diana Toshiko",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Holiday, Comedy,christmas, Fantasy",
+        "category": "private",
+        "topPick": "N",
+        "description": "After getting into a car accident on Christmas Eve, a wealthy businessman whose family relationships have suffered is given twelve chances by Santa Claus to relive the same day and make things right with his daughter and loved ones. Starring Kelsey Grammer and Spencer Grammer.",
+        "embedId": "18220137843238",
+        "source": "ok.ru",
+        "posterUrl": "images/the-12-days-of-christmas-eve-2022.jpg",
+        "amazonUrl": ""
+    },
+    {
+        "id": "other-mommy-2026",
+        "title": "Other Mommy (2026) Full Movie | Jessica Chastain & Jay Duplass | Supernatural Horror",
+        "year": 2026,
+        "director": "Rob Savage",
+        "cast": "Jessica Chastain, Jay Duplass, Arabella Olivia Clark, Dichen Lachman, Arian Moayed, Karen Allen",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Horror, Thriller, Mystery",
+        "category": "private",
+        "topPick": "N",
+        "description": "An eight-year-old girl living in a troubled household confronts a sinister supernatural entity emerging from her closet that mimics her mother's appearance and terrorizes her family. Starring Jessica Chastain, Jay Duplass, and Arabella Olivia Clark.",
+        "embedId": "18220134828582",
+        "source": "ok.ru",
+        "posterUrl": "images/other-mommy-2026.jpg",
+        "amazonUrl": ""
+    },
+    {
         "id": "pride-and-prejudice-2005",
         "title": "Pride & Prejudice (2005) Full Movie | Keira Knightley & Matthew Macfadyen | Romance Drama",
         "year": 2005,
         "director": "Joe Wright",
         "cast": "Keira Knightley, Matthew Macfadyen, Brenda Blethyn, Donald Sutherland, Rosamund Pike, Judi Dench",
         "language": "English, French",
-        "topPick": "Y",
+        "topPick": "n",
         "quality": "HD",
         "genres": "Romance, Drama, Period",
         "description": "In Georgian-era England, spirited Elizabeth Bennet clashes with the reserved Mr. Darcy as family pressures and social misunderstandings test them. Starring Keira Knightley and Matthew Macfadyen.",
@@ -22,7 +107,7 @@
         "director": "Robert Z. Leonard",
         "cast": "Greer Garson, Laurence Olivier, Mary Boland, Edna May Oliver, Edmund Gwenn, Maureen O'Sullivan",
         "language": "English",
-        "topPick": "Y",
+        "topPick": "n",
         "quality": "HD",
         "genres": "Romance, Drama, Classics",
         "description": "In 19th-century England, spirited Elizabeth Bennet clashes with proud aristocrat Mr. Darcy as Mrs. Bennet tries to marry off her five daughters. Starring Greer Garson and Laurence Olivier.",
@@ -344,7 +429,7 @@
         "embedId": "10657231669798",
         "source": "ok.ru",
         "posterUrl": "images/silent-night-2020.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B00IDfObn"
     },
     {
         "id": "do-you-fear-what-i-fear-2025",
@@ -434,7 +519,7 @@
         "embedId": "4248626727462",
         "source": "ok.ru",
         "posterUrl": "images/the-best-christmas-pageant-ever-2024.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B05dYoTm3"
     },
     {
         "id": "the-christmas-chronicles-2018",
@@ -494,7 +579,7 @@
         "embedId": "v7hjfgc",
         "source": "rumble",
         "posterUrl": "images/beyond-tomorrow-1940.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B00TC5ySm"
     },
     {
         "id": "california-schemin-2025",
@@ -732,7 +817,7 @@
         "embedId": "15668855441998",
         "source": "ok.ru",
         "posterUrl": "images/the-small-back-room-1949.jpg",
-        "amazonUrl": "",
+        "amazonUrl": "https://link.amazon/B0c2chkYj",
         "topPick": "N",
         "language": "English"
     },
@@ -27547,7 +27632,7 @@
             "1940s"
         ],
         "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGJiYjRjNjUtZWFjOS00MDEzLWJiOGMtMzNhMWVmNGI2MzY2XkEyXkFqcGc@._V1_.jpg",
-        "amazonUrl": "",
+        "amazonUrl": "https://link.amazon/B09aaIzDj",
         "source": "rumble",
         "embedId": "v72ksw4"
     },
