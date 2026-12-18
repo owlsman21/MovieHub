@@ -29085,16 +29085,21 @@
         "amazonUrl": ""
     },
     {
-        "id": "Angel-on-My-Shoulder-1946",
-        "title": "Angel on My Shoulder",
-        "year": "1946",
+        "id": "angel-on-my-shoulder-1946",
+        "title": "Angel on My Shoulder (1946) Full Movie | Paul Muni, Anne Baxter & Claude Rains | Classic Fantasy Noir",
+        "year": 1946,
+        "director": "Archie Mayo",
+        "cast": "Paul Muni, Anne Baxter, Claude Rains, Onslow Stevens, George Cleveland, Erskine Sanford, Marion Martin, Hardie Albright",
+        "language": "English",
         "quality": "1080p BluRay",
-        "genres": "Fantasy, Film-Noir, Crime",
-        "description": "A deceased gangster is sent back to Earth by the Devil to inhabit the body of a straight-laced judge, but his plans for revenge are complicated by his host's virtuous life.",
+        "genres": "Fantasy, Film Noir, Crime, Classics",
+        "category": "public",
+        "topPick": "N",
+        "description": "A deceased gangster is sent back to Earth by the Devil to inhabit the body of a straight-laced judge, but his plans for revenge are complicated by his host's virtuous life. Starring Paul Muni, Anne Baxter, and Claude Rains.",
+        "embedId": "v737zl6",
         "source": "rumble",
-        "url": "v737zl6",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTA4NzI0MDU0MTBeQTJeQWpwZ15BbWU4MDYxODQ1MzMx._V1_.jpg",
-        "amazonUrl": ""
+        "posterUrl": "images/angel-on-my-shoulder-1946.jpg",
+        "amazonUrl": "https://link.amazon/B0dnbDrmG"
     },
     {
         "id": "Doctor-at-Sea-1955",
