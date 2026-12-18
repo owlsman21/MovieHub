@@ -1,5 +1,39 @@
 [
     {
+        "id": "the-brasher-doubloon-1947",
+        "title": "The Brasher Doubloon (1947) Full Movie | George Montgomery & Nancy Guild | Classic Film Noir",
+        "year": 1947,
+        "director": "John Brahm",
+        "cast": "George Montgomery, Nancy Guild, Conrad Janis, Roy Roberts, Fritz Kortner, Florence Bates",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Mystery, Crime, Classics",
+        "category": "public",
+        "topPick": "N",
+        "description": "Hired by a wealthy Pasadena widow to recover a priceless stolen gold coin, private eye Philip Marlowe uncovers blackmail, dark family secrets, and murder inside a shadowy mansion. Starring George Montgomery and Nancy Guild.",
+        "embedId": "v7hxbgk",
+        "source": "rumble",
+        "posterUrl": "images/the-brasher-doubloon-1947.jpg",
+        "amazonUrl": "https://link.amazon/B03eFLJZn"
+    },
+    {
+        "id": "whirlpool-1949",
+        "title": "Whirlpool (1949) Full Movie | Gene Tierney & Richard Conte | Classic Film Noir",
+        "year": 1949,
+        "director": "Otto Preminger",
+        "cast": "Gene Tierney, Richard Conte, José Ferrer, Charles Bickford, Barbara O'Neil, Eduard Franz, Constance Collier",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Thriller, Mystery, Classics",
+        "category": "public",
+        "topPick": "N",
+        "description": "The kleptomaniac wife of a wealthy Los Angeles psychoanalyst falls under the spell of a devious hypnotist and is framed for a brutal murder. Starring Gene Tierney, Richard Conte, and José Ferrer.",
+        "embedId": "d8b7cXZ-9TI",
+        "source": "youtube",
+        "posterUrl": "images/whirlpool-1949.jpg",
+        "amazonUrl": "https://link.amazon/B0bGqy75q"
+    },
+    {
         "id": "the-admiral-was-a-lady-1950",
         "title": "The Admiral Was a Lady (1950) Full Movie | Edmond O'Brien & Wanda Hendrix | Classic Comedy",
         "year": 1950,
@@ -896,7 +930,7 @@
         "embedId": "4047920368229",
         "source": "ok.ru",
         "posterUrl": "images/kiss-the-blood-off-my-hands-1948.jpg",
-        "amazonUrl": "",
+        "amazonUrl": "https://link.amazon/B01pZzIf9",
         "topPick": "N",
         "language": "English"
     },
@@ -912,9 +946,9 @@
         "description": "A former private eye living quietly under an assumed name in a small town is pulled back into a deadly web of betrayal and murder when a ruthless gambler and a femme fatale from his past resurface.",
         "embedId": "2206786914816",
         "source": "ok.ru",
+        "topPick": "N",
         "posterUrl": "images/out-of-the-past-1947.jpg",
-        "amazonUrl": "",
-        "topPick": "N"
+        "amazonUrl": "https://link.amazon/B0eGbuYcY"
     },
     {
         "id": "purple-hearts-1984",
