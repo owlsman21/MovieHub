@@ -1,5 +1,56 @@
 [
     {
+        "id": "a-stolen-life-1946",
+        "title": "A Stolen Life (1946) Full Movie | Bette Davis & Glenn Ford | Classic Drama",
+        "year": 1946,
+        "director": "Curtis Bernhardt",
+        "cast": "Bette Davis, Glenn Ford, Dane Clark, Walter Brennan, Charlie Ruggles, Bruce Bennett, Peggy Knudsen",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Drama, Romance, Classics",
+        "category": "public",
+        "topPick": "Y",
+        "description": "When her scheming twin sister drowns in a boating accident, a shy, gentle painter assumes her sister's identity—and her marriage to the man she secretly loves—only to discover her sister's life was built on lies. Starring Bette Davis in a tour-de-force dual role alongside Glenn Ford.",
+        "embedId": "16296126646827",
+        "source": "ok.ru",
+        "posterUrl": "images/a-stolen-life-1946.jpg",
+        "amazonUrl": "https://link.amazon/B0iDpjimx"
+    },
+    {
+        "id": "strangers-in-the-night-1944",
+        "title": "Strangers in the Night (1944) Full Movie | William Terry & Virginia Grey | Classic Film Noir",
+        "year": 1944,
+        "director": "Anthony Mann",
+        "cast": "William Terry, Virginia Grey, Helene Thimig, Edith Barrett, Anne O'Neal",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Mystery, Thriller, Classics",
+        "category": "public",
+        "topPick": "N",
+        "description": "Returning from World War II, a wounded Marine travels to meet the pen pal he fell in love with—only to discover her mother has invented a terrifying fantasy. Directed by Anthony Mann and starring William Terry and Virginia Grey.",
+        "embedId": "v7hxqko",
+        "source": "rumble",
+        "posterUrl": "images/strangers-in-the-night-1944.jpg",
+        "amazonUrl": "https://link.amazon/B02R44GlX"
+    },
+    {
+        "id": "the-reckless-moment-1949",
+        "title": "The Reckless Moment (1949) Full Movie | James Mason & Joan Bennett | Classic Film Noir",
+        "year": 1949,
+        "director": "Max Ophüls",
+        "cast": "James Mason, Joan Bennett, Geraldine Brooks, Henry O'Neill, Shepperd Strudwick, David Bair, Roy Roberts",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Drama, Thriller, Crime, Classics",
+        "category": "private",
+        "topPick": "N",
+        "description": "When her teenage daughter becomes involved in an accidental death, a devoted suburban mother disposes of the body to protect her family—only to find herself blackmailed by a smooth-talking criminal who unexpectedly falls for her. Starring James Mason and Joan Bennett.",
+        "embedId": "PfDHquBHhJc",
+        "source": "youtube",
+        "posterUrl": "images/the-reckless-moment-1949.jpg",
+        "amazonUrl": "https://link.amazon/B0cUTcT6F"
+    },
+    {
         "id": "the-brasher-doubloon-1947",
         "title": "The Brasher Doubloon (1947) Full Movie | George Montgomery & Nancy Guild | Classic Film Noir",
         "year": 1947,
@@ -262,7 +313,7 @@
         "embedId": "18145679116838",
         "source": "ok.ru",
         "posterUrl": "images/street-fighter-2026.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B00UMLXmD"
     },
     {
         "id": "drummer-boy-2026",
@@ -278,7 +329,7 @@
         "embedId": "18157005048358",
         "source": "ok.ru",
         "posterUrl": "images/drummer-boy-2026.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B070eM4tn"
     },
     {
         "id": "the-razors-edge-1946",
@@ -294,7 +345,7 @@
         "embedId": "7441030253083",
         "source": "ok.ru",
         "posterUrl": "images/the-razors-edge-1946.jpg",
-        "amazonUrl": "https://link.amazon/B0fN30YMW"
+        "amazonUrl": "https://link.amazon/B05nWnO4S"
     },
     {
         "id": "the-hidden-hand-1942",
