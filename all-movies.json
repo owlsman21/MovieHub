@@ -1,5 +1,91 @@
 [
     {
+            "id": "lady-in-the-lake-1946",
+            "title": "Lady in the Lake (1946) Full Movie | Robert Montgomery, Audrey Totter & Lloyd Nolan | Classic Film Noir",
+            "year": 1946,
+            "director": "Robert Montgomery",
+            "cast": "Robert Montgomery, Audrey Totter, Lloyd Nolan, Tom Tully, Leon Ames, Jayne Meadows, Richard Simmons, Morris Ankrum",
+            "language": "English",
+            "quality": "1080p BluRay",
+            "genres": "Film Noir, Mystery, Crime, Classics",
+            "category": "vip",
+            "topPick": "N",
+            "description": "Told entirely from the detective's first-person point of view, Philip Marlowe is hired by a magazine editor to find her boss's missing wife, plunging him into a tangled web of blackmail and murder. Directed by and starring Robert Montgomery, with Audrey Totter and Lloyd Nolan.",
+            "embedId": "7711586978331",
+            "source": "ok.ru",
+            "posterUrl": "images/lady-in-the-lake-1946.jpg",
+            "amazonUrl": "https://link.amazon/B01RmdGbl"
+        },
+    {
+            "id": "the-return-of-the-whistler-1948",
+            "title": "The Return of the Whistler (1948) Full Movie | Michael Duane, Lenore Aubert & Dick Lane | Classic Film Noir",
+            "year": 1948,
+            "director": "D. Ross Lederman",
+            "cast": "Michael Duane, Lenore Aubert, Dick Lane, James Cardwell, Ann Shoemaker, Sarah Padden, Ann Doran",
+            "language": "English",
+            "quality": "1080p BluRay",
+            "genres": "Film Noir, Mystery, Crime, Thriller, Classics",
+            "category": "vip",
+            "topPick": "N",
+            "description": "When his fiancée vanishes from a small-town hotel overnight, a man teams up with a shady private detective and uncovers a dangerous estate plot. Starring Michael Duane, Lenore Aubert, and Dick Lane.",
+            "embedId": "7711601723931",
+            "source": "ok.ru",
+            "posterUrl": "images/the-return-of-the-whistler-1948.jpg",
+            "amazonUrl": "https://link.amazon/B09Lilklx"
+        },
+    {
+            "id": "the-power-of-the-whistler-1945",
+            "title": "The Power of the Whistler (1945) Full Movie | Richard Dix, Janis Carter & Jeff Donnell | Classic Film Noir",
+            "year": 1945,
+            "director": "Lew Landers",
+            "cast": "Richard Dix, Janis Carter, Jeff Donnell, Loren Tindall, Tala Birell, John Abbott, Murray Alper",
+            "language": "English",
+            "quality": "1080p BluRay",
+            "genres": "Film Noir, Mystery, Crime, Thriller, Classics",
+            "category": "vip",
+            "topPick": "N",
+            "description": "When an amnesiac stranger is struck by a car, a woman who helps him piece together his past begins to suspect he may actually be an escaped murderer. Starring Richard Dix, Janis Carter, and Jeff Donnell.",
+            "embedId": "7722254273051",
+            "source": "ok.ru",
+            "posterUrl": "images/the-power-of-the-whistler-1945.jpg",
+            "amazonUrl": "https://link.amazon/B0hGKEAyV"
+        },
+    {
+            "id": "voice-of-the-whistler-1945",
+            "title": "Voice of the Whistler (1945) Full Movie | Richard Dix, Lynn Merrick & Rhys Williams | Classic Film Noir",
+            "year": 1945,
+            "director": "William Castle",
+            "cast": "Richard Dix, Lynn Merrick, Rhys Williams, James Cardwell, Tom Kennedy, Donald Woods, Gigi Perreau",
+            "language": "English",
+            "quality": "1080p BluRay",
+            "genres": "Film Noir, Mystery, Crime, Thriller, Classics",
+            "category": "vip",
+            "topPick": "N",
+            "description": "A wealthy industrialist told he has only months to live marries his nurse and retreats to an isolated coastal lighthouse, where a jealous caretaker and a sudden recovery spark a deadly plot. Starring Richard Dix, Lynn Merrick, and Rhys Williams.",
+            "embedId": "7730778802715",
+            "source": "ok.ru",
+            "posterUrl": "images/voice-of-the-whistler-1945.jpg",
+            "amazonUrl": "https://link.amazon/B01X2WEpB"
+        },
+ 
+       {
+            "id": "jane-eyre-1943",
+            "title": "Jane Eyre (1943) Full Movie | Orson Welles & Joan Fontaine | Classic Gothic Drama",
+            "year": 1943,
+            "director": "Robert Stevenson",
+            "cast": "Orson Welles, Joan Fontaine, Margaret O'Brien, Peggy Ann Garner, John Sutton, Sara Allgood, Henry Daniell, Agnes Moorehead",
+            "language": "English",
+            "quality": "1080p BluRay",
+            "genres": "Gothic Drama, Romance, Classics",
+            "category": "public",
+            "topPick": "N",
+            "description": "An orphaned governess arrives at the brooding Thornfield Hall and becomes drawn to its dark, enigmatic master, Edward Rochester, whose manor conceals a tragic secret. Starring Orson Welles and Joan Fontaine.",
+            "embedId": "M4BnWEDS-pY",
+            "source": "youtube",
+            "posterUrl": "images/jane-eyre-1943.jpg",
+            "amazonUrl": "https://link.amazon/B0evLdjCC"
+        },
+    {
         "id": "a-stolen-life-1946",
         "title": "A Stolen Life (1946) Full Movie | Bette Davis & Glenn Ford | Classic Drama",
         "year": 1946,
@@ -2081,7 +2167,7 @@
         "embedId": "4042835429915",
         "source": "ok.ru",
         "posterUrl": "images/secret-beyond-the-door-1947.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B00ZSlq7E"
     },
     {
         "id": "man-afraid-1957",
@@ -2113,7 +2199,7 @@
         "embedId": "3167390599707",
         "source": "ok.ru",
         "posterUrl": "images/pushover-1954.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B0izCRGZh"
     },
     {
         "id": "alias-nick-beal-1949",
@@ -5896,7 +5982,7 @@
         "embedId": "4918410283760",
         "source": "ok.ru",
         "posterUrl": "images/the-tijuana-story-1957.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B00fUMIto"
     },
     {
         "id": "conflict-1945",
