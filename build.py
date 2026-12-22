@@ -12,9 +12,13 @@ BASE_URL = 'https://moviehub.uk/'
 DEFAULT_POSTER = 'https://moviehub.uk/images/moviehub.png'
 DEFAULT_DESC = 'Stream restored classic cinema, golden era westerns, film noir, and rare movies completely free on MovieHub.'
 
+# Set True only after confirming your site/routing supports static share pages as canonicals
+USE_STATIC_CANONICAL = False
+
 
 def sanitize_filename(name):
-    name = str(name)
+    name = str(name).strip()
+    name = re.sub(r'\s+', '-', name)
     return re.sub(r'[:\\/*?"<>|]', '-', name)
 
 
@@ -36,7 +40,6 @@ def resolve_poster_url(poster_url):
     p = str(poster_url).strip()
     if p.startswith('http://') or p.startswith('https://'):
         return p
-    # Strip leading slashes so local paths like "images/foo.jpg" work cleanly
     clean_rel = p.lstrip('/')
     return f"{BASE_URL}{clean_rel}"
 
@@ -58,13 +61,52 @@ def build_share_page(movie, safe_id):
 
     share_url = f"{BASE_URL}{SHARE_DIR}/{safe_id}.html"
     target_url = f"{BASE_URL}movie-details.html?id={safe_id}"
+    canonical_url = share_url if USE_STATIC_CANONICAL else target_url
     poster_full_url = resolve_poster_url(movie.get('posterUrl'))
+
+    director = (movie.get('director') or '').strip()
+    cast_raw = movie.get('cast') or ''
+    cast_list = [c.strip() for c in (cast_raw.split(',') if isinstance(cast_raw, str) else cast_raw) if str(c).strip()]
+    genres_raw = movie.get('genres') or ''
+    genre_list = [g.strip() for g in (genres_raw.split(',') if isinstance(genres_raw, str) else genres_raw) if str(g).strip()]
+
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Movie",
+        "name": display_title,
+        "description": raw_desc,
+        "image": poster_full_url,
+        "url": canonical_url,
+    }
+    if str(year).isdigit():
+        schema["dateCreated"] = str(year)
+    if director:
+        schema["director"] = {"@type": "Person", "name": director}
+    if cast_list:
+        schema["actor"] = [{"@type": "Person", "name": name} for name in cast_list[:8]]
+    if genre_list:
+        schema["genre"] = genre_list
+
+    schema_json = json.dumps(schema, ensure_ascii=False).replace("</", "<\\/")
 
     esc_title = html.escape(display_title, quote=True)
     esc_desc = html.escape(short_desc, quote=True)
+    esc_full_desc = html.escape(raw_desc, quote=True)
     esc_share = html.escape(share_url, quote=True)
     esc_target = html.escape(target_url, quote=True)
+    esc_canonical = html.escape(canonical_url, quote=True)
     esc_poster = html.escape(poster_full_url, quote=True)
+    esc_director = html.escape(director, quote=True)
+    esc_cast = html.escape(', '.join(cast_list), quote=True)
+
+    meta_lines = []
+    if director:
+        meta_lines.append(f"<p style=\"color:#bbb;margin:6px 0;\">Director: {esc_director}</p>")
+    if cast_list:
+        meta_lines.append(f"<p style=\"color:#bbb;margin:6px 0;\">Cast: {esc_cast}</p>")
+    meta_html = "\n        ".join(meta_lines)
+
+    redirect_script = "" if USE_STATIC_CANONICAL else f"\n    <script>window.location.replace({json.dumps(target_url)});</script>"
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -73,7 +115,7 @@ def build_share_page(movie, safe_id):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{esc_title} | MovieHub</title>
     <meta name="description" content="{esc_desc}">
-    <link rel="canonical" href="{esc_target}">
+    <link rel="canonical" href="{esc_canonical}">
 
     <meta property="og:type" content="video.movie">
     <meta property="og:site_name" content="MovieHub">
@@ -90,13 +132,15 @@ def build_share_page(movie, safe_id):
     <meta name="twitter:description" content="{esc_desc}">
     <meta name="twitter:image" content="{esc_poster}">
 
-    <script>window.location.replace({json.dumps(target_url)});</script>
+    <script type="application/ld+json">{schema_json}</script>{redirect_script}
 </head>
-<body style="background:#0a0a0a;color:#fff;font-family:sans-serif;text-align:center;padding:50px 20px;">
+<body style="background:#0a0a0a;color:#fff;font-family:sans-serif;text-align:center;padding:50px 20px;max-width:720px;margin:0 auto;">
     <a href="{esc_target}" style="text-decoration:none;color:#fff;display:inline-block;">
-        <img src="https://moviehub.uk/images/moviehub.png" alt="MovieHub" style="width:160px;max-width:80%;border-radius:12px;margin-bottom:16px;">
-        <h2 style="margin:0 0 8px;color:#ffdd00;">{esc_title}</h2>
-        <p style="margin:0;color:#ccc;font-size:15px;">Tap the logo or title to watch free on MovieHub</p>
+        <img src="{esc_poster}" alt="{esc_title}" style="width:220px;max-width:85%;border-radius:12px;margin-bottom:16px;">
+        <h1 style="margin:0 0 8px;color:#ffdd00;font-size:24px;">{esc_title}</h1>
+        <p style="margin:0 0 12px;color:#ddd;font-size:15px;line-height:1.5;">{esc_full_desc}</p>
+        {meta_html}
+        <p style="margin:18px 0 0;color:#ffdd00;font-weight:bold;">Watch free on MovieHub</p>
     </a>
 </body>
 </html>
@@ -159,7 +203,7 @@ def load_and_consolidate_movies():
 
 def main():
     movies = load_and_consolidate_movies()
-    movies = sorted(movies, key=lambda m: m.get('id', ''))
+    movies = sorted(movies, key=lambda m: str(m.get('id', '')))
 
     os.makedirs(SHARE_DIR, exist_ok=True)
 
@@ -197,8 +241,9 @@ def main():
                 sf.write(build_share_page(movie, safe_id))
             share_count += 1
 
+            loc_url = f"{BASE_URL}{SHARE_DIR}/{safe_id}.html" if USE_STATIC_CANONICAL else f"{BASE_URL}movie-details.html?id={safe_id}"
             xml_lines.append('  <url>')
-            xml_lines.append(f'    <loc>{BASE_URL}movie-details.html?id={safe_id}</loc>')
+            xml_lines.append(f'    <loc>{html.escape(loc_url, quote=True)}</loc>')
             xml_lines.append(f'    <lastmod>{today}</lastmod>')
             xml_lines.append('  </url>')
 

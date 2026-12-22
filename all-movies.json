@@ -1,5 +1,55 @@
 [
     {
+        "id": "the-devils-party-1938",
+        "title": "The Devil's Party (1938) Full Movie | Victor McLaglen, William Gargan & Paul Kelly | Classic 1930s Gangster Crime Drama",
+        "year": 1938,
+        "director": "Ray McCarey",
+        "cast": "Victor McLaglen, William Gargan, Paul Kelly, Beatrice Roberts, Frank Jenks, John Gallaudet, Samuel S. Hinds",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Crime, Drama, Classics",
+        "topPick": "N",
+        "description": "Four childhood friends from New York's Hell's Kitchen take very different paths as adults—two become policemen, one a priest, and Marty Malone (Victor McLaglen) a nightclub owner tied up in gambling rackets. When their annual reunion turns deadly after a murder cover-up, lifelong loyalties are pushed to the breaking point in this brisk 1930s crime drama.",
+        "embedId": "v7i4w8a",
+        "source": "rumble",
+        "posterUrl": "images/the-devils-party-1938.jpg",
+        "amazonUrl": "https://link.amazon/B00xZpHaW"
+    },
+    {
+        "id": "the-amazing-dr-clitterhouse-1938",
+        "title": "The Amazing Dr. Clitterhouse (1938) Full Movie | Edward G. Robinson, Claire Trevor & Humphrey Bogart | Classic Crime",
+        "year": 1938,
+        "director": "Anatole Litvak",
+        "cast": "Edward G. Robinson, Claire Trevor, Humphrey Bogart, Allen Jenkins, Donald Crisp, Gale Page, Henry O'Neill, John Litel",
+        "language": "English",
+        "quality": "1080p BluRay",
+        "genres": "Crime, Comedy, Drama, Classics",
+        "category": "vip",
+        "topPick": "N",
+        "description": "A respected society physician joins a gang of jewel thieves to study the psychological and physical effects of crime firsthand, only to find himself tangled in murder and blackmail. Starring Edward G. Robinson, Claire Trevor, and Humphrey Bogart.",
+        "embedId": "2792699333147",
+        "source": "ok.ru",
+        "posterUrl": "images/the-amazing-dr-clitterhouse-1938.jpg",
+        "amazonUrl": "the-amazing-dr-clitterhouse-1938"
+    },
+    {
+        "id": "the-chase-1946",
+        "title": "The Chase (1946) Full Movie | Robert Cummings, Michèle Morgan & Peter Lorre | Film Noir",
+        "year": 1946,
+        "director": "Arthur Ripley",
+        "cast": "Robert Cummings, Michèle Morgan, Steve Cochran, Peter Lorre, Lloyd Corrigan, Jack Holt",
+        "language": "English",
+        "quality": "HD",
+        "genres": "Film Noir, Crime, Mystery, Thriller, Classics",
+        "category": "public",
+        "topPick": "Y",
+        "description": "When an unemployed war veteran returns a lost wallet to a sadistic Miami gangster, he is hired as the mobster's chauffeur and soon drawn into a desperate plot to help the man's terrified wife escape to Havana. Starring Robert Cummings, Michèle Morgan, Steve Cochran, and Peter Lorre.",
+        "embedId": "v7i106y",
+        "source": "rumble",
+        "posterUrl": "images/the-chase-1946.jpg",
+        "amazonUrl": "https://link.amazon/B060KEhHv"
+    },
+    {
         "id": "the-diary-of-anne-frank-1959",
         "title": "The Diary of Anne Frank (1959) Full Movie | Millie Perkins, Joseph Schildkraut & Shelley Winters | Classic Drama",
         "year": 1959,
@@ -8663,7 +8713,7 @@
         "embedId": "v7d3fnk",
         "source": "rumble",
         "posterUrl": "images/behind-green-lights-1946.jpg",
-        "amazonUrl": ""
+        "amazonUrl": "https://link.amazon/B03CctmZc"
     },
     {
         "id": "back-to-bataan-1945",
