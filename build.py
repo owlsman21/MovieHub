@@ -34,6 +34,24 @@ def normalize_languages(movie):
     return ['English']
 
 
+def normalize_str_field(value, sep=', '):
+    """Normalize a string or list field into a clean string."""
+    if isinstance(value, list):
+        return sep.join(str(x).strip() for x in value if str(x).strip())
+    if value is None:
+        return ''
+    return str(value).strip()
+
+
+def normalize_list_field(value):
+    """Normalize a string or list field into a list of non-empty strings."""
+    if isinstance(value, list):
+        return [str(x).strip() for x in value if str(x).strip()]
+    if isinstance(value, str) and value.strip():
+        return [part.strip() for part in value.split(',') if part.strip()]
+    return []
+
+
 def resolve_poster_url(poster_url):
     if not poster_url:
         return DEFAULT_POSTER
@@ -45,7 +63,7 @@ def resolve_poster_url(poster_url):
 
 
 def build_share_page(movie, safe_id):
-    raw_title = movie.get('title') or 'Classic Movie'
+    raw_title = normalize_str_field(movie.get('title')) or 'Classic Movie'
     clean_title = re.sub(r'\s*\(\d{4}\)\s*$', '', raw_title.split('|')[0]).strip()
     year = movie.get('year')
     langs = normalize_languages(movie)
@@ -54,7 +72,7 @@ def build_share_page(movie, safe_id):
 
     display_title = f"{clean_title} ({year}){lang_suffix}" if year else f"{clean_title}{lang_suffix}"
 
-    raw_desc = (movie.get('description') or DEFAULT_DESC).strip()
+    raw_desc = normalize_str_field(movie.get('description')) or DEFAULT_DESC
     if non_english_langs and raw_desc == DEFAULT_DESC:
         raw_desc = f"{', '.join(non_english_langs)} version — {raw_desc}"
     short_desc = (raw_desc[:155].strip() + '...') if len(raw_desc) > 155 else raw_desc
@@ -64,11 +82,9 @@ def build_share_page(movie, safe_id):
     canonical_url = share_url if USE_STATIC_CANONICAL else target_url
     poster_full_url = resolve_poster_url(movie.get('posterUrl'))
 
-    director = (movie.get('director') or '').strip()
-    cast_raw = movie.get('cast') or ''
-    cast_list = [c.strip() for c in (cast_raw.split(',') if isinstance(cast_raw, str) else cast_raw) if str(c).strip()]
-    genres_raw = movie.get('genres') or ''
-    genre_list = [g.strip() for g in (genres_raw.split(',') if isinstance(genres_raw, str) else genres_raw) if str(g).strip()]
+    director = normalize_str_field(movie.get('director'))
+    cast_list = normalize_list_field(movie.get('cast'))
+    genre_list = normalize_list_field(movie.get('genres'))
 
     schema = {
         "@context": "https://schema.org",
